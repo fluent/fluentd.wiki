@@ -1,3 +1,3 @@
 Welcome to the fluentd wiki!
 
-Visit us at http://fluentd.org/
+Come on down and visit us at http://fluentd.org/
