@@ -2,7 +2,9 @@
 
 We have several ideas to go. We need feedback! 
 
-## Idea 1: `<filter>` syntax
+## Ideas
+
+### Idea 1: `<filter>` syntax
 
 ```
 <source>
@@ -28,7 +30,7 @@ We have several ideas to go. We need feedback!
 </match>
 ```
 
-## Idea 2: `<copy>` syntax instead of `<filter>`
+### Idea 2: `<copy>` syntax instead of `<filter>`
 
 ```
 <source>
