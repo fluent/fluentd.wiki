@@ -308,8 +308,6 @@ Scenario:
 <a name="example3"/>
 ## Example 3
 
-Scenario: Fluentd receives system logs, application logs and other logs from a UNIX socket OR TCP socket. It does streaming aggregation only on system and application logs. Then archives all logs.
-
 Scenario:
 * Read from system, app, or other logs from TCP or UNIX socket
 * Do streaming aggregation only system and app logs
