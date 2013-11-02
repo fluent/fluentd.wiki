@@ -236,10 +236,23 @@ Welcome to add more examples to this page!
   type forward
 </source>
 
+# passed data from unix socket are routed by its tags
+<source => @split>
+  type unix
+</source>
+
 # http go to archive directly
 <source => @archive>
   type http
 </source>
+
+<label @split>
+  <match>
+    type redirect
+    <case {syslog,applog}.** => @aggregate />
+    <else => @archive />
+  </match>
+</label>
 
 <label @aggregate>
   <match>
