@@ -2,6 +2,11 @@
 
 We have several ideas to go. We need feedback! 
 
+* [Ideas](#ideas)
+* [Example 1](#example1)
+* [Example 2](#example2)
+* [Example 3](#example3)
+
 <a name="ideas"/>
 ## Ideas
 
@@ -9,10 +14,6 @@ We have several ideas to go. We need feedback!
 * idea 2: **No filter_ plugins** (keep using out_* plugins). Users use **nested \<match\>** to filter/convert records. \<source\> can't have nested \<match\> sections.
 * Idea 3: Similar to 2 but **\<source\> outputs records ONLY to the nested \<match\>** (\<source\> must have nested \<match\> sections).
 * Idea 4: Similar to 3 but **\<source\> can't be in \<label\>** (must be toplevel). \<source\> and \<match\> can have **to_label** attribute.
-
-* [Example 1](#example1)
-* [Example 2](#example2)
-* [Example 3](#example3)
 
 Welcome to add more examples to this page!
 
