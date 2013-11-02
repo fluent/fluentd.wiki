@@ -4,9 +4,9 @@ We have several ideas to go. We need feedback!
 
 ## Ideas
 
-* idea 1: adds `<filter>` syntax and `filter_*` plugins.
-* idea 2: developers use Output plugin to write filtering / converting plugins. Users use nested `<match>` to filter/convert records. `<source>` can't have nested `<match>` section.
-* Idea 3: Similar to 2 but `<source>` can have nested `<match>` sections. But, `<source>` outputs records only to the nested `<match>` sections.
+* idea 1: **Add \<filter\> syntax**. **Add filter_ plugins**.
+* idea 2: **No filter_ plugins** (keep using out_* plugins). Users use **nested \<match\>** to filter/convert records. \<source\> can't have nested \<match\> sections.
+* Idea 3: Similar to 2 but \<source\> can have nested \<match\> sections. But **\<source\> outputs records ONLY to the nested \<match\>**.
 
 Welcome to add more examples to this page!
 
