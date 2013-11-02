@@ -13,6 +13,8 @@ Welcome to add more examples to this page!
 
 ## Example 1
 
+Scenario: Fluentd does streaming aggregation to other MongoDB AND archiving to S3
+
 ### Idea 1
 
 ```sh
@@ -29,7 +31,7 @@ Welcome to add more examples to this page!
   </filter>
  
   <match>
-    type forward
+    type mongodb
   </match>
 </filter>
 
@@ -50,7 +52,7 @@ Welcome to add more examples to this page!
 <copy **>
   type groupcounter
   <match>
-    type forward
+    type mongodb
   </match>
 </copy>
 
@@ -70,7 +72,7 @@ Welcome to add more examples to this page!
   <copy **>
     type groupcounter
     <match>
-      type forward
+      type mongodb
     </match>
   </copy>
 
@@ -85,8 +87,33 @@ Welcome to add more examples to this page!
 
 (Same with idea 2)
 
+### Idea 5
+
+```sh
+<source => @aggregate_and_archive>
+  type forward
+</source>
+
+<label @aggregate_and_archive>
+  # real-time aggregation
+  <match **>
+    type groupcounter
+    <match>
+      type mongodb
+    </match>
+  </match>
+
+  # archive
+  <match **>
+    type s3
+  </match>
+</label>
+```
+
 
 ## Example 2
+
+Scenario: Fluentd receives logs from TCP and does streaming aggregation. Then join the log with other logs received from HTTP and archive them to S3.
 
 ### Idea 1
 
@@ -236,14 +263,144 @@ Welcome to add more examples to this page!
   type forward
 </source>
 
-# passed data from unix socket are routed by its tags
-<source => @split>
-  type unix
-</source>
-
 # http go to archive directly
 <source => @archive>
   type http
+</source>
+
+<label @aggregate>
+  <match>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+    # groupcounter needs to have nested <match> OR " => @label"
+  </match>
+
+  # same level match means always copy
+  <match>
+    type redirect
+    to_label @archive
+  </match>
+</label>
+
+<label @archive>
+  <match>
+    type s3
+  </match>
+</label>
+```
+
+
+## Example 3
+
+Scenario: Fluentd receives system logs, application logs and other logs from a UNIX socket OR TCP socket. It does streaming aggregation only on system and application logs. Then archives all logs.
+
+### Idea 1
+
+```sh
+<source>
+  type forward
+</source>
+
+<source>
+  type unix
+</source>
+
+<filter {syslog,applog}.**>
+  type copy
+
+  <filter>
+    type groupcounter
+  <filter>
+  <match>
+    type forward
+  </match>
+</filter>
+
+<match>
+  type s3
+</match>
+```
+
+### Idea 2
+
+```sh
+<source>
+  type forward
+</source>
+
+<source>
+  type unix
+</source>
+
+<copy {syslog,applog}.**>
+  <match>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+  </match>
+</copy>
+
+<match>
+  type s3
+</match>
+```
+
+### Idea 3
+
+```sh
+<source>
+  type forward
+  
+  <match>
+    type redirect
+    label @aggregate
+  </match>
+</source>
+
+<source>
+  type unix
+
+  <match>
+    type redirect
+    label @aggregate
+  </match>
+</source>
+
+<label @aggregate>
+  <copy {syslog,applog}.**>
+    <match>
+      type groupcounter
+      <match>
+        type forward
+      </match>
+    </match>
+  </filter>
+
+  <match>
+    type s3
+  </match>
+</label>
+```
+
+
+### Idea 4
+
+(Same with idea 2)
+
+### Idea 5
+
+```sh
+# forwarded data go to aggregate, then to archive
+<source => @split>
+  type forward
+</source>
+
+# passed data from unix socket are routed by its tags
+<source => @split>
+  type unix
 </source>
 
 <label @split>
@@ -262,7 +419,9 @@ Welcome to add more examples to this page!
     </match>
     # groupcounter needs to have nested <match> OR " => @label"
   </match>
-  <match>  # same level match means always copy
+
+  # same level match means always copy
+  <match>
     type redirect
     to_label @archive
   </match>
