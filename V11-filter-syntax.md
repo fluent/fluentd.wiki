@@ -396,7 +396,28 @@ Scenario: Fluentd receives system logs, application logs and other logs from a U
 
 ### Idea 4
 
-(Same with idea 2)
+```sh
+<source>
+  type forward
+</source>
+
+<source>
+  type unix
+</source>
+
+<copy {syslog,applog}.**>
+  <match>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+  </match>
+</copy>
+
+<match>
+  type s3
+</match>
+```
 
 ### Idea 5
 
