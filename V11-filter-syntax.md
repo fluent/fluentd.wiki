@@ -8,6 +8,8 @@ We have several ideas to go. We need feedback!
 * idea 2: developers use Output plugin to write filtering / converting plugins. Users use nested `<match>` to filter/convert records. `<source>` can't have nested `<match>` section.
 * Idea 3: Similar to 2 but `<source>` can have nested `<match>` sections. But, `<source>` outputs records only to the nested `<match>` sections.
 
+Welcome to add more examples to this page!
+
 ## Example 1
 
 ### Idea 1
