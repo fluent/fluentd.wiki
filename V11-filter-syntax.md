@@ -4,7 +4,13 @@ We have several ideas to go. We need feedback!
 
 ## Ideas
 
-### Idea 1: `<filter>` syntax
+* idea 1: `<filter>` syntax and add `filter_*` plugins.
+* idea 2: developers use Output plugin to write filtering / converting plugins. Users use nested `<match>` sections for those plugins. But `<source>` can't have nested `<match>` section.
+* Idea 3: Similar to 2. but `<source>` can have nested `<match>` sections. But, `<source>` outputs records only to the nested `<match>` sections.
+
+## Example 1
+
+### Idea 1
 
 ```
 <source>
@@ -30,7 +36,7 @@ We have several ideas to go. We need feedback!
 </match>
 ```
 
-### Idea 2: `<copy>` syntax instead of `<filter>`
+### Idea 2
 
 ```
 <source>
@@ -51,9 +57,30 @@ We have several ideas to go. We need feedback!
 </match>
 ```
 
-## Other examples
+### Idea 3
 
-### Idea 1: `<filter>` syntax
+```
+<source>
+  type forward
+
+  # real-time aggregation
+  <copy **>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+  </copy>
+
+  # archive
+  <match **>
+    type s3
+  </match>
+</source>
+```
+
+## Example 2
+
+### Idea 1
 
 ```
 <source>
@@ -84,13 +111,13 @@ We have several ideas to go. We need feedback!
 </match>
 ```
 
-### Idea 2: `<copy>` syntax instead of `<filter>`
+### Idea 2
 
 ```
 <label forward1>
   <source>
     type forward
-    # source can't have nested <match>
+    # source can't have nested match
   </source>
 
   <copy **>
@@ -118,7 +145,42 @@ We have several ideas to go. We need feedback!
 </label>
 
 <label archive>
-  # archive
+  <match **>
+    type s3
+  </match>
+</label>
+```
+
+### Idea 3
+
+```
+<source>
+  type forward
+  # source can't have nested match
+
+  <copy **>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+  </copy>
+
+  <match>
+    type redirect
+    label archive
+  </match>
+</source>
+
+<source>
+  type http
+
+  <match>
+    type redirect
+    label archive
+  </match>
+</source>
+
+<label archive>
   <match **>
     type s3
   </match>
