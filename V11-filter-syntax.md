@@ -114,7 +114,8 @@ We have several ideas to go. We need feedback!
 ### Idea 2
 
 ```
-<label forward1>
+<label aggregate_and_archive>
+  # forwarded data go to aggregate, then to archive
   <source>
     type forward
     # source can't have nested match
@@ -133,18 +134,12 @@ We have several ideas to go. We need feedback!
   </match>
 </label>
 
-<label http1>
+<label archive>
+  # http go to archive directly
   <source>
     type http
   </source>
 
-  <match>
-    type redirect
-    label archive
-  </match>
-</label>
-
-<label archive>
   <match>
     type s3
   </match>
