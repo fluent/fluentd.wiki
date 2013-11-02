@@ -2,6 +2,12 @@
 
 We have several ideas to go. We need feedback! 
 
+* [Ideas](#ideas)
+* [Example 1](#example1)
+* [Example 2](#example2)
+* [Example 3](#example3)
+
+<a name="ideas"/>
 ## Ideas
 
 * idea 1: **Add \<filter\> syntax**. **Add filter_ plugins**.
@@ -11,6 +17,7 @@ We have several ideas to go. We need feedback!
 
 Welcome to add more examples to this page!
 
+<a name="example1"/>
 ## Example 1
 
 Scenario: Fluentd does streaming aggregation to other MongoDB AND archiving to S3
@@ -110,7 +117,7 @@ Scenario: Fluentd does streaming aggregation to other MongoDB AND archiving to S
 </label>
 ```
 
-
+<a name="example2"/>
 ## Example 2
 
 Scenario: Fluentd receives logs from TCP and does streaming aggregation. Then join the log with other logs received from HTTP and archive them to S3.
@@ -291,7 +298,7 @@ Scenario: Fluentd receives logs from TCP and does streaming aggregation. Then jo
 </label>
 ```
 
-
+<a name="example3"/>
 ## Example 3
 
 Scenario: Fluentd receives system logs, application logs and other logs from a UNIX socket OR TCP socket. It does streaming aggregation only on system and application logs. Then archives all logs.
