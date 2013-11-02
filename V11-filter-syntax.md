@@ -373,11 +373,11 @@ Scenario: Fluentd receives system logs, application logs and other logs from a U
 
   <match>
     type redirect
-    label @aggregate
+    label aggregate
   </match>
 </source>
 
-<label @aggregate>
+<label aggregate>
   <copy {syslog,applog}.**>
     <match>
       type groupcounter
