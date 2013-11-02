@@ -106,7 +106,7 @@ We have several ideas to go. We need feedback!
   </match>
 </label>
 
-<label>
+<label http1>
   <source>
     type http
   </source>
