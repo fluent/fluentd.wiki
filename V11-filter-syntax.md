@@ -4,9 +4,9 @@ We have several ideas to go. We need feedback!
 
 ## Ideas
 
-* idea 1: `<filter>` syntax and add `filter_*` plugins.
-* idea 2: developers use Output plugin to write filtering / converting plugins. Users use nested `<match>` sections for those plugins. But `<source>` can't have nested `<match>` section.
-* Idea 3: Similar to 2. but `<source>` can have nested `<match>` sections. But, `<source>` outputs records only to the nested `<match>` sections.
+* idea 1: adds `<filter>` syntax and `filter_*` plugins.
+* idea 2: developers use Output plugin to write filtering / converting plugins. Users use nested `<match>` to filter/convert records. `<source>` can't have nested `<match>` section.
+* Idea 3: Similar to 2 but `<source>` can have nested `<match>` sections. But, `<source>` outputs records only to the nested `<match>` sections.
 
 ## Example 1
 
@@ -106,7 +106,7 @@ We have several ideas to go. We need feedback!
 </source>
 
 # archive
-<match **>
+<match>
   type s3
 </match>
 ```
@@ -120,7 +120,7 @@ We have several ideas to go. We need feedback!
     # source can't have nested match
   </source>
 
-  <copy **>
+  <copy>
     type groupcounter
     <match>
       type forward
@@ -145,7 +145,7 @@ We have several ideas to go. We need feedback!
 </label>
 
 <label archive>
-  <match **>
+  <match>
     type s3
   </match>
 </label>
@@ -158,7 +158,7 @@ We have several ideas to go. We need feedback!
   type forward
   # source can't have nested match
 
-  <copy **>
+  <copy>
     type groupcounter
     <match>
       type forward
@@ -181,7 +181,7 @@ We have several ideas to go. We need feedback!
 </source>
 
 <label archive>
-  <match **>
+  <match>
     type s3
   </match>
 </label>
