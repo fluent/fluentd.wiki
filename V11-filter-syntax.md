@@ -21,7 +21,10 @@ Welcome to add more examples to this page!
 <a name="example1"/>
 ## Example 1
 
-Scenario: Fluentd does streaming aggregation to other MongoDB AND archiving to S3
+Scenario:
+* Read data from TCP
+* Streaming aggregation to MongoDB
+* Archive to S3
 
 ### Idea 1
 
@@ -121,7 +124,10 @@ Scenario: Fluentd does streaming aggregation to other MongoDB AND archiving to S
 <a name="example2"/>
 ## Example 2
 
-Scenario: Fluentd receives logs from TCP and does streaming aggregation. Then join the log with other logs received from HTTP and archive them to S3.
+Scenario:
+* Read from TCP and do streaming aggregation
+* Read from HTTP
+* Archive all logs to S3
 
 ### Idea 1
 
@@ -303,6 +309,12 @@ Scenario: Fluentd receives logs from TCP and does streaming aggregation. Then jo
 ## Example 3
 
 Scenario: Fluentd receives system logs, application logs and other logs from a UNIX socket OR TCP socket. It does streaming aggregation only on system and application logs. Then archives all logs.
+
+Scenario:
+* Read from system, app, or other logs from TCP or UNIX socket
+* Do streaming aggregation only system and app logs
+* Archive all logs to S3
+
 
 ### Idea 1
 
