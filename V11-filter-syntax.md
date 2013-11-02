@@ -227,3 +227,37 @@ Welcome to add more examples to this page!
   </match>
 </label>
 ```
+
+### Idea 5
+
+```sh
+# forwarded data go to aggregate, then to archive
+<source => @aggregate>
+  type forward
+</source>
+
+# http go to archive directly
+<source => @archive>
+  type http
+</source>
+
+<label @aggregate>
+  <match>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+    # groupcounter needs to have nested <match> OR " => @label"
+  </match>
+  <match>  # same level match means always copy
+    type redirect
+    to_label @archive
+  </match>
+</label>
+
+<label @archive>
+  <match>
+    type s3
+  </match>
+</label>
+```
