@@ -429,6 +429,44 @@ Scenario:
 </match>
 ```
 
+### Idea 4 with :route built-in plugin
+
+```sh
+<source>
+  type forward
+</source>
+
+<source>
+  type unix
+</source>
+
+<match **>
+  type route
+  <rule {syslog,applog}.**>
+    to_label @aggregate
+    copy
+  </rule>
+  <rule>
+    to_label @archive
+  </rule>
+</copy>
+
+<label @aggregate>
+  <match>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+  </match>
+</label>
+
+<label @archive>
+  <match>
+    type s3
+  </match>
+</label>
+```
+
 ### Idea 5
 
 ```sh
