@@ -13,7 +13,7 @@ We have several ideas to go. We need feedback!
 * idea 1: **Add \<filter\> syntax**. **Add filter_ plugins**.
 * idea 2: **No filter_ plugins** (keep using out_* plugins). Users use **nested \<match\>** to filter/convert records. \<source\> can't have nested \<match\> sections.
 * Idea 3: Similar to 2 but **\<source\> outputs records ONLY to the nested \<match\>** (\<source\> must have nested \<match\> sections).
-* Idea 4: Similar to 3 but **\<source\> can't be in \<label\>** (must be toplevel). \<source\> and \<match\> can have **to_label** attribute.
+* Idea 4: Similar to 2 but **\<source\> can't be in \<label\>** (must be toplevel). \<source\> and \<match\> can have **to_label** attribute.
 * Idea 5:
 
 Welcome to add more examples to this page!
