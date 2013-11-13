@@ -3,9 +3,9 @@
 We have several ideas to go. We need feedback! 
 
 * [Ideas](#ideas)
-* [Example 1](#example1)
-* [Example 2](#example2)
-* [Example 3](#example3)
+* [Example A](#exampleA)
+* [Example B](#exampleB)
+* [Example C](#exampleC)
 
 <a name="ideas"/>
 ## Ideas
@@ -18,8 +18,8 @@ We have several ideas to go. We need feedback!
 
 Welcome to add more examples to this page!
 
-<a name="example1"/>
-## Example 1
+<a name="exampleA"/>
+## Example A
 
 Scenario:
 * Read data from TCP
@@ -121,8 +121,8 @@ Scenario:
 </label>
 ```
 
-<a name="example2"/>
-## Example 2
+<a name="exampleB"/>
+## Example B
 
 Scenario:
 * Read from TCP and do streaming aggregation
@@ -305,8 +305,8 @@ Scenario:
 </label>
 ```
 
-<a name="example3"/>
-## Example 3
+<a name="exampleC"/>
+## Example C
 
 Scenario:
 * Read from system, app, or other logs from TCP or UNIX socket
