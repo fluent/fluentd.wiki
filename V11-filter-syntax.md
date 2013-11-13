@@ -472,3 +472,31 @@ Scenario:
   </match>
 </label>
 ```
+
+### Idea 5 (shorter configuration: same rule)
+
+```sh
+# forwarded data go to aggregate, then to archive
+<source => @out>
+  type forward
+</source>
+
+# passed data from unix socket are routed by its tags
+<source => @out>
+  type unix
+</source>
+
+<label @out>
+  <match {syslog,applog}.**>
+    type groupcounter
+    <match>
+      type forward
+    </match>
+    # groupcounter needs to have nested <match> OR " => @label"
+  </match>
+  # same level match means always copy
+  <match **>
+    type s3
+  </match>
+</label>
+```
