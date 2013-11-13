@@ -429,7 +429,7 @@ Scenario:
 </match>
 ```
 
-### Idea 4 with :route built-in plugin
+### Idea 4 with "route" built-in plugin
 
 ```sh
 <source>
@@ -440,12 +440,14 @@ Scenario:
   type unix
 </source>
 
-<match **>
+<match>
   type route
+
   <rule {syslog,applog}.**>
     to_label @aggregate
     copy
   </rule>
+
   <rule>
     to_label @archive
   </rule>
