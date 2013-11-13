@@ -443,14 +443,13 @@ Scenario:
 <match>
   type route
 
-  <rule {syslog,applog}.**>
+  <copy {syslog,applog}.**>
     to_label @aggregate
-    copy
-  </rule>
+  </copy>
 
-  <rule>
+  <match>
     to_label @archive
-  </rule>
+  </mathc>
 </copy>
 
 <label @aggregate>
