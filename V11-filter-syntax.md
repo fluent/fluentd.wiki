@@ -163,7 +163,7 @@ Scenario:
 ### Idea 2
 
 ```sh
-<label aggregate_and_archive>
+<label @aggregate_and_archive>
   # forwarded data go to aggregate, then to archive
   <source>
     type forward
@@ -179,11 +179,11 @@ Scenario:
 
   <match>
     type redirect
-    label archive
+    to_label @archive
   </match>
 </label>
 
-<label archive>
+<label @archive>
   # http go to archive directly
   <source>
     type http
