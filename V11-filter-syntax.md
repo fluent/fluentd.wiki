@@ -14,7 +14,7 @@ We have several ideas to go. We need feedback!
 * idea 2: **No filter_ plugins** (keep using out_* plugins). Users use **nested \<match\>** to filter/convert records. \<source\> can't have nested \<match\> sections.
 * Idea 3: Similar to 2 but **\<source\> outputs records ONLY to the nested \<match\>** (\<source\> must have nested \<match\> sections).
 * Idea 4: Similar to 2 but **\<source\> can't be in \<label\>** (must be toplevel). \<source\> and \<match\> can have **to_label** attribute.
-* Idea 5:
+* Idea 5: \<source\> is not allowed to have nested matches. Multi-\<match\> tags in same nested level always get copied events. And configuration syntax is extended for labels.
 
 Welcome to add more examples to this page!
 
