@@ -1,6 +1,6 @@
 # Filter/Copy syntax and nested match
 
-We have several ideas to go. We need feedback! 
+We have several ideas to go. We need feedback! See [discussion](https://github.com/fluent/fluentd/issues/216).
 
 * [Ideas](#ideas)
 * [Example A](#exampleA)
@@ -10,9 +10,9 @@ We have several ideas to go. We need feedback!
 <a name="ideas"/>
 ## Ideas
 
-* idea 1: **Add \<filter\> syntax**. **Add filter_ plugins**.
+* <s>idea 1: **Add \<filter\> syntax**. **Add filter_ plugins**.</s>
 * idea 2: **No filter_ plugins** (keep using out_* plugins). Users use **nested \<match\>** to filter/convert records. \<source\> can't have nested \<match\> sections.
-* Idea 3: Similar to 2 but **\<source\> outputs records ONLY to the nested \<match\>** (\<source\> must have nested \<match\> sections).
+* <s>Idea 3: Similar to 2 but **\<source\> outputs records ONLY to the nested \<match\>** (\<source\> must have nested \<match\> sections).</s>
 * Idea 4: Similar to 2 but **\<source\> can't be in \<label\>** (must be toplevel). \<source\> and \<match\> can have **to_label** attribute.
 * Idea 5: \<source\> is not allowed to have nested matches. Multi-\<match\> tags in same nested level always get copied events. All matches can emit events to nested child matches only. And configuration syntax is extended for labels.
 
