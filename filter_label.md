@@ -2,7 +2,99 @@
 
 ## syntax
 
-```conf
+### filter
+
+```
+<filter [PATTERN]>
+  type NAME
+  ...
+</filter>
+```
+
+### filter_set
+
+```
+<filter_set @NAME>
+  <filter [PATTERN]>
+    type TYPE
+    ...
+  </filter>
+
+  ...
+</filter_set>
+
+<filter [PATTERN]>
+  type filter_set
+  name NAME
+</filter>
+```
+
+### label
+
+```
+<source>
+  type TYPE
+  @label NAME
+</source>
+
+<label NAME>
+  <filter [PATTERN]>
+  </filter>
+
+  ...
+
+  <match [PATTERN]>
+  <match>
+</label>
+```
+
+### copy
+
+```
+<source>
+  type TYPE
+  ...
+</source>
+
+<copy [PATTERN]>
+  type NAME
+</copy>
+
+<match [PATTERN]>
+  type TYPE
+  ...
+</match>
+```
+
+### copy + label
+
+```
+<source>
+  type TYPE
+  ...
+</source>
+
+<copy [PATTERN]>
+  @label NAME
+</copy>
+
+<label NAME>
+  <filter [PATTERN]>
+  </filter>
+
+  ...
+
+  <match [PATTERN]>
+  <match>
+</label>
+```
+
+
+## Example
+
+### sharing filter sets
+
+```
 <source>
   type forward
   @label archive
@@ -10,7 +102,6 @@
 
 <source>
   type http
-  ...
   @label mydebug
 </source>
 
