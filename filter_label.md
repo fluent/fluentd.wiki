@@ -25,7 +25,7 @@
 
 <filter [PATTERN]>
   type filter_set
-  name NAME
+  name @NAME
 </filter>
 ```
 
@@ -34,10 +34,10 @@
 ```
 <source>
   type TYPE
-  @label NAME
+  @label @NAME
 </source>
 
-<label NAME>
+<label @NAME>
   <filter [PATTERN]>
   </filter>
 
@@ -80,11 +80,15 @@
 
 <label NAME>
   <filter [PATTERN]>
+    type TYPE
+    ...
   </filter>
 
   ...
 
   <match [PATTERN]>
+    type TYPE
+    ...
   <match>
 </label>
 ```
@@ -97,12 +101,12 @@
 ```
 <source>
   type forward
-  @label archive
+  @label @archive
 </source>
 
 <source>
   type http
-  @label mydebug
+  @label @mydebug
 </source>
 
 <filter_set @add_host_info>
@@ -136,6 +140,34 @@
 
   <match **>  # note: "**" is optional. this tag can be <match>
     type stdout
+  </match>
+</label>
+```
+
+### archive & alerting
+
+```
+<source>
+  type forward
+</source>
+
+<copy>
+  @label @alert
+</copy>
+
+<match>
+  type s3
+  ...
+</match>
+
+<label @alert>
+  <filter>
+    type grep
+  </filter>
+
+  <match>
+    type hipchat
+    ...
   </match>
 </label>
 ```
