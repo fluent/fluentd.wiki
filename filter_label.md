@@ -66,6 +66,8 @@
 
 * (@tagomoris)
  * Only `label` section can have `match` sections?
+ * (@frsyuki)
+   * No. `label` and top-level can have `match` sections (for backward-compatibility reason)
 
 ### copy
 
@@ -165,7 +167,8 @@
 
 * (@tagomoris)
  * Must Label names be like `@STRING`?
-
+ * (@frsyuki)
+   * Yes, that's the idea here. Concept is that declared symbol names in the config file have `@`
 
 ### archive & alerting
 
