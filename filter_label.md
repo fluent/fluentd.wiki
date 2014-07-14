@@ -44,6 +44,11 @@
  * It seems better to use `filter_list` or simply `filters`.
  * (@frsyuki)
    * `filter_list` sounds better name. Or how about `filter_group`?
+* (@sonots)
+ * Both `filter_set`'s name and `label`'s name start from `@`? It would be open to misunderstanding. 
+   * Ah, so it is a declared symbol. Understand. 
+* (@sonots)
+ * Cannot `filter_set` have `match` section?
 
 ### label
 
@@ -68,6 +73,8 @@
  * Only `label` section can have `match` sections?
  * (@frsyuki)
    * No. `label` and top-level can have `match` sections (for backward-compatibility reason)
+* (@sonots)
+ * Can `label` section be only a first-level section? That is, `<match><label>` nesting is not allowed?
 
 ### copy
 
