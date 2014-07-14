@@ -35,9 +35,15 @@
  * Attribute name `name` is too popular word for reserved attribute name
   * Probably many plugins now use `name` attribute.
   * If `@NAME` means label, `@label` can be available also in `<filter>` sections.
+  * (@frsyuki)
+    * Concept of filter_set is to declare a sequence of filters sot hat we can reuse it many times.
+    * `filter_set` is a special plugin which uses the declared sequence of filters. `filter_set` supports only `name` attribute to specify a declared sequence.
+      * so, `name` attribute doesn't conflict with other attributes because `name` is the only parameter
 * (@tagomoris)
  * Does `_set` means filters without fixed order?
  * It seems better to use `filter_list` or simply `filters`.
+ * (@frsyuki)
+   * `filter_list` sounds better name. Or how about `filter_group`?
 
 ### label
 
