@@ -46,7 +46,7 @@
    * `filter_list` sounds better name. Or how about `filter_group`?
 * (@sonots)
  * Both `filter_set`'s name and `label`'s name start from `@`? It would be open to misunderstanding. 
-   * Ah, so it is a declared symbol. Understand. 
+   * (@sonots) Ah, so it is a declared symbol. Understand. 
 * (@sonots)
  * Cannot `filter_set` have `match` section?
 
