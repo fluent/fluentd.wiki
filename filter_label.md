@@ -157,6 +157,10 @@
 </label>
 ```
 
+* (@tagomoris)
+ * Must Label names be like `@STRING`?
+
+
 ### archive & alerting
 
 ```
