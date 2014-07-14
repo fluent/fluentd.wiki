@@ -75,6 +75,8 @@
    * No. `label` and top-level can have `match` sections (for backward-compatibility reason)
 * (@sonots)
  * Can `label` section be only a first-level section? That is, `<match><label>` nesting is not allowed?
+* (@sonots)
+ * In my understanding, the `label` is used only for routing inside a process. `tag` is used in forwarding messages among multiple processes. Is this correct?
 
 ### copy
 
