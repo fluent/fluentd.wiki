@@ -29,6 +29,16 @@
 </filter>
 ```
 
+* (@tagomoris)
+ * What `name` attribute means? Forwarding to filter_set? Or other?
+ * Is `@NAME` of `filter_set` different from `@NAME` of `label`? Are there any diff?
+ * Attribute name `name` is too popular word for reserved attribute name
+  * Probably many plugins now use `name` attribute.
+  * If `@NAME` means label, `@label` can be available also in `<filter>` sections.
+* (@tagomoris)
+ * Does `_set` means filters without fixed order?
+ * It seems better to use `filter_list` or simply `filters`.
+
 ### label
 
 ```
@@ -47,6 +57,9 @@
   <match>
 </label>
 ```
+
+* (@tagomoris)
+ * Only `label` section can have `match` sections?
 
 ### copy
 
