@@ -77,6 +77,8 @@
  * Can `label` section be only a first-level section? That is, `<match><label>` nesting is not allowed?
 * (@sonots)
  * In my understanding, the `label` is used only for routing inside a process. `tag` is used in forwarding messages among multiple processes. Is this correct?
+* (@sonots)
+ * `@label @LABELANME` is available only for `source` and `copy`?
 
 ### copy
 
