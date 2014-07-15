@@ -65,9 +65,25 @@ TODO
   * Implement worker_type=spawn to ServerEngine
 
 
-### Zero-downtime restart
+### SocketManager
 
-* Main changes
-** Implement SocketManager
+* Purpose: **Zero-downtime restart**
+* Design:
+  * Add a new class named SocketManager
+  * SocketManager listens TCP/UDP sockets in the parent process of ServerEngine
+    * Child processes requests the parent process to listen a TCP/UDP socket
+    * The parent process listens a new socket and passes its file descriptor to the child process
+* Implementation:
+  * On Linux: https://github.com/fluent/fluentd/blob/v11/lib/fluentd/socket_manager/unix.rb
+  * On Windows: TODO. Keywords: [WSADuplicateSocket](http://msdn.microsoft.com/en-us/library/windows/desktop/ms740478(v=vs.85).aspx), [ffi](https://github.com/ffi/ffi/wiki/Windows-Examples)
+
 
 ### New Buffer API
+
+* Purpose: **Buffer plugins should be easier to create**
+* Design:
+  * Not designed yet
+* Implementation:
+  * Create a new Buffer class
+  * Create a new buffered output class (in Fluentd::plugin namespace?)
+  * Create an adaptor code into old buffered output class to use the new Buffer class
