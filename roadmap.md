@@ -1,6 +1,6 @@
 # Roadmap of Fluentd
 
-## Fluentd v1
+## Fluentd v1.0
 
 ### Filter & Label
 
