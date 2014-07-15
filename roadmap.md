@@ -23,6 +23,7 @@
 * Design:
   * Route broken events (which caused a exception in `emit` of output plugins) to a special built-in label
   * Provide a base class or mix-in for plugin developers
+  * Don't use `chain` any more
 * Implementation:
   * EventRouter catches an exception and calls [@error_handle_collector.emit](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102)
   * Optionally, output plugins can call directly `@error_handle_collector.emit`.
