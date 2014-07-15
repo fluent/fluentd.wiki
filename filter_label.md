@@ -110,6 +110,8 @@
 </match>
 ```
 
+* (@tagomoris) How about `<tee *>` section instead of `<copy>`?
+
 ### copy + label
 
 ```
