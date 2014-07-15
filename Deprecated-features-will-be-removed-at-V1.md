@@ -1,4 +1,5 @@
 - Old TailInput. TailInput will be an alias of NewTailInput
+  - in_tail_multiline and in_tail_ex are already merged into in_tail
 - Remove Rubygems 1.7 or earlier support in plugin lookup
 - Old `return time, record` parser API. Use `yield time, record` instead
 - out_forward's `host` and `port`
