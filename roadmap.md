@@ -4,20 +4,54 @@
 
 ### Filter & Label
 
-* Main changes
-** [filter_label](filter_label)
-* Other changes
+* Goal: **Don't rewrite tags!**
+  * Users can use tag as an identifier of a data source
+* Design:
+  * See [filter_label](filter_label)
+* Implementation:
+  * See [filter_label](filter_label)
 
-## Later
+## v1.1
+
+TODO
+
+## v1.2
+
+TODO
+
+## v1.3
+
+TODO
+
+## Backlog
 
 ### Error stream
 
-* Main changes
-** Add error stream based on label
-* Other changes
-** Don't use `chain` any more
+* Goal: Provide users with a **standardized concept and config syntax to handle broken events**
+* Design:
+  * Route broken events (which caused a exception in `emit` of output plugins) to a special built-in label
+  * Provide a base class or mix-in for plugin developers
+* Implementation:
+  * EventRouter catches an exception and calls `@error_handle_collector.emit`: https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102
+  * Optionally, output plugins can call directly `@error_handle_collector.emit`.
+    * In this case, output plugins should not throw an exception.
+    * This is necessary if only part of multiple events in a EventStream are broken.
+    * In other words, output plugins need to call handle exceptions appropriately if they have optimization to handle multiple events at once.
+
 
 ### Actor
+
+* Goal: Provide plugin developers with **a API set to start/stop threads and receive/send data through sockets**
+* Design:
+  * Create new class
+  * Initialize/start/stop the class automatically at a base class or mix-in module.
+* Necessary refactoring:
+  * Add `#close` method to all plugins to not cause "already closed" exception
+    * `#shutdown` stops emitting new records
+    * `#close` stops receiving new records
+    * Actor stops threads at `shutdown` and closes sockets at `#close`
+* Implementation:
+  * Perhaps Actor should use a library which supports JRuby and Windows.
 
 
 ### ServerEngine
@@ -29,4 +63,3 @@
 ** Implement SocketManager
 
 ### New Buffer API
-
