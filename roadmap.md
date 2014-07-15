@@ -51,10 +51,18 @@ TODO
     * `#close` stops receiving new records
     * Actor stops threads at `shutdown` and closes sockets at `#close`
 * Implementation:
-  * Perhaps Actor should use a library which supports JRuby and Windows.
+  * Actor should use an IO library which supports JRuby and Windows.
+  * Otherwise, Actor can use threads.
 
 
 ### ServerEngine
+
+* Purpose: **Support Windows** and simplify multi-process code
+* Design:
+  * Replace supervisor and server code with ServerEngine
+  * Including daemonize, logging, shutdown/restart, and signal handling.
+* Implementation:
+  * Implement worker_type=spawn to ServerEngine
 
 
 ### Zero-downtime restart
