@@ -13,26 +13,18 @@
 
 ## v1.1
 
-TODO
+## v2.0
 
-## v1.2
-
-TODO
-
-## v1.3
-
-TODO
-
-## Backlog
+## TODO items
 
 ### Error stream
 
-* Goal: Provide users with a **standardized concept and config syntax to handle broken events**
+* Goal: Provide **standardized concept and config syntax to handle broken events** to users
 * Design:
   * Route broken events (which caused a exception in `emit` of output plugins) to a special built-in label
   * Provide a base class or mix-in for plugin developers
 * Implementation:
-  * EventRouter catches an exception and calls `@error_handle_collector.emit`: https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102
+  * EventRouter catches an exception and calls [@error_handle_collector.emit](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102)
   * Optionally, output plugins can call directly `@error_handle_collector.emit`.
     * In this case, output plugins should not throw an exception.
     * This is necessary if only part of multiple events in a EventStream are broken.
@@ -41,7 +33,7 @@ TODO
 
 ### Actor
 
-* Goal: Provide plugin developers with **a API set to start/stop threads and receive/send data through sockets**
+* Goal: Provide **a API set to start/stop threads and receive/send data through sockets** to plugin developers
 * Design:
   * Create new class
   * Initialize/start/stop the class automatically at a base class or mix-in module.
@@ -74,7 +66,7 @@ TODO
     * Child processes requests the parent process to listen a TCP/UDP socket
     * The parent process listens a new socket and passes its file descriptor to the child process
 * Implementation:
-  * On Linux: https://github.com/fluent/fluentd/blob/v11/lib/fluentd/socket_manager/unix.rb
+  * On Linux: [v11/SocketManager](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/socket_manager/unix.rb)
   * On Windows: TODO. Keywords: [WSADuplicateSocket](http://msdn.microsoft.com/en-us/library/windows/desktop/ms740478(v=vs.85).aspx), [ffi](https://github.com/ffi/ffi/wiki/Windows-Examples)
 
 
