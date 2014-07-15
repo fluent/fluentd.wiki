@@ -49,6 +49,10 @@
    * (@sonots) Ah, so it is a declared symbol. Understand. 
 * (@sonots)
  * Cannot `filter_set` have `match` section?
+ * (@frsyuki)
+   * No. But you can use `label` if you want to consume records.
+     * `filter_set` doesn't consume records (continues match sections)
+     * `label` always consumes records. If records don't match in the label, it shows warning messages ("no pattern matched").
 
 ### label
 
@@ -75,10 +79,18 @@
    * No. `label` and top-level can have `match` sections (for backward-compatibility reason)
 * (@sonots)
  * Can `label` section be only a first-level section? That is, `<match><label>` nesting is not allowed?
+ * (@frsyuki)
+    * That's right. `label` is a top-level section. `<match><label>` is not allowed.
+    * Instead, you can declare a label using `<label @mylabel>` and use it by `<match>@label @mylabel</match>`.
 * (@sonots)
  * In my understanding, the `label` is used only for routing inside a process. `tag` is used in forwarding messages among multiple processes. Is this correct?
+ * (@frsyuki)
+    * Yes. in/out_forward doesn't send labels. Namespace of the labels (declared symbols) is limited so that users can know all used labels from local *.conf files.
 * (@sonots)
  * `@label @LABELANME` is available only for `source` and `copy`?
+ * (@frsyuki)
+    * All input plugins (`<source>` sections) can have `@label` attribute. This will be handled by the Fluentd core automatically.
+    * And if we reuse the implementation in v11 branch, Fluentd core provides a special built-in output plugin named "relabel" or something. And default `type` attribute of `<match>` sections is "relabel". Thus `<match>@label @NAME</match>` and `<copy>@label @NAME</copy>` are valid.
 
 ### copy
 
