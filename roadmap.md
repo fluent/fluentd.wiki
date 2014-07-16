@@ -1,6 +1,6 @@
 # Roadmap of Fluentd
 
-## Fluentd v0.12 (mid-August)
+## Fluentd v0.12 (early August)
 
 ### Filter & Label
 
@@ -11,7 +11,7 @@
 * Implementation:
   * See [filter_label](filter_label)
 
-## v0.13
+## v0.13 (mid August?)
 
 ## v0.14
 
