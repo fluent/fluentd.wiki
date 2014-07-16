@@ -1,11 +1,11 @@
-# Roadmap of Fluentd
+# Fluentd's Roadmap
 
 ## v0.12 (early August)
 
 ### Filter & Label
 
 * Goal: **Don't rewrite tags!**
-  * Users can use tag as an identifier of a data source
+  * Encourage the use of a tag as an identifier of a data source, NOT as a mechanism to filter/modify data. Use [filter_label](filter_label) for the latter.
 * Design:
   * See [filter_label](filter_label)
 * Implementation:
@@ -30,7 +30,7 @@
 
 ## v0.14 (mid August)
 
-## v0.15
+## v0.15 (TBD)
 
 ## v1.0
 
