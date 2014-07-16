@@ -11,7 +11,11 @@
 * Implementation:
   * See [filter_label](filter_label)
 
-## v0.13 (mid August)
+## v0.13
+
+Odd number is development version
+
+## v0.14 (mid August)
 
 ### Actor
 
@@ -27,8 +31,6 @@
 * Implementation:
   * Actor should use an IO library which supports JRuby and Windows.
   * Otherwise, Actor can use threads.
-
-## v0.14 (mid August)
 
 ## v0.15 (TBD)
 
