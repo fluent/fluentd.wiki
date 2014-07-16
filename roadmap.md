@@ -30,6 +30,12 @@
 
 ## v0.14 (mid August)
 
+## v0.15
+
+## v1.0
+
+## TODO items
+
 ### Error stream
 
 * Goal: Provide **standardized concept and config syntax to handle broken events** to users
@@ -43,12 +49,6 @@
     * In this case, output plugins should not throw an exception.
     * This is necessary if only part of multiple events in a EventStream are broken.
     * In other words, output plugins need to call handle exceptions appropriately if they have optimization to handle multiple events at once.
-
-## v0.15
-
-## v1.0
-
-## TODO items
 
 ### ServerEngine
 
