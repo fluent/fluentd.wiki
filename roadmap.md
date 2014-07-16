@@ -1,6 +1,6 @@
 # Roadmap of Fluentd
 
-## Fluentd v0.12 (early August)
+## v0.12 (early August)
 
 ### Filter & Label
 
@@ -11,28 +11,7 @@
 * Implementation:
   * See [filter_label](filter_label)
 
-## v0.13 (mid August?)
-
-## v0.14
-
-## v1.0
-
-## TODO items
-
-### Error stream
-
-* Goal: Provide **standardized concept and config syntax to handle broken events** to users
-* Design:
-  * Route broken events (which caused a exception in `emit` of output plugins) to a special built-in label
-  * Provide a base class or mix-in for plugin developers
-  * Don't use `chain` any more
-* Implementation:
-  * EventRouter catches an exception and calls [@error_handle_collector.emit](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102)
-  * Optionally, output plugins can call directly `@error_handle_collector.emit`.
-    * In this case, output plugins should not throw an exception.
-    * This is necessary if only part of multiple events in a EventStream are broken.
-    * In other words, output plugins need to call handle exceptions appropriately if they have optimization to handle multiple events at once.
-
+## v0.13 (mid August)
 
 ### Actor
 
@@ -49,6 +28,27 @@
   * Actor should use an IO library which supports JRuby and Windows.
   * Otherwise, Actor can use threads.
 
+## v0.14 (mid August)
+
+### Error stream
+
+* Goal: Provide **standardized concept and config syntax to handle broken events** to users
+* Design:
+  * Route broken events (which caused a exception in `emit` of output plugins) to a special built-in label
+  * Provide a base class or mix-in for plugin developers
+  * Don't use `chain` any more
+* Implementation:
+  * EventRouter catches an exception and calls [@error_handle_collector.emit](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102)
+  * Optionally, output plugins can call directly `@error_handle_collector.emit`.
+    * In this case, output plugins should not throw an exception.
+    * This is necessary if only part of multiple events in a EventStream are broken.
+    * In other words, output plugins need to call handle exceptions appropriately if they have optimization to handle multiple events at once.
+
+## v0.15
+
+## v1.0
+
+## TODO items
 
 ### ServerEngine
 
@@ -58,7 +58,6 @@
   * Including daemonize, logging, shutdown/restart, and signal handling.
 * Implementation:
   * Implement worker_type=spawn to ServerEngine
-
 
 ### SocketManager
 
@@ -71,7 +70,6 @@
 * Implementation:
   * On Linux: [v11/SocketManager](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/socket_manager/unix.rb)
   * On Windows: TODO. Keywords: [WSADuplicateSocket](http://msdn.microsoft.com/en-us/library/windows/desktop/ms740478(v=vs.85).aspx), [ffi](https://github.com/ffi/ffi/wiki/Windows-Examples)
-
 
 ### New Buffer API
 
