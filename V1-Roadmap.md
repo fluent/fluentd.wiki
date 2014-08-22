@@ -1,6 +1,6 @@
 # Fluentd's Roadmap
 
-## v0.12 (early August)
+## v0.12 (August)
 
 ### Filter & Label
 
@@ -11,11 +11,13 @@
 * Implementation:
   * See [filter_label](filter_label)
 
+Maybe including partially Error Stream support because Error Stream is a part of Label.
+
 ## v0.13
 
 Odd number is development version
 
-## v0.14 (mid August)
+## v0.14 (September)
 
 ### Actor
 
