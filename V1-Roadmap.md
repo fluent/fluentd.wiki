@@ -1,6 +1,6 @@
 # Fluentd's Roadmap
 
-## v0.12 (August)
+## v0.12 (2014 winter)
 
 ### Filter & Label
 
@@ -17,7 +17,7 @@ Maybe including partially Error Stream support because Error Stream is a part of
 
 Odd number is development version
 
-## v0.14 (September)
+## v0.14 (2015 Spring)
 
 ### Actor
 
@@ -33,26 +33,6 @@ Odd number is development version
 * Implementation:
   * Actor should use an IO library which supports JRuby and Windows.
   * Otherwise, Actor can use threads.
-
-## v0.15 (TBD)
-
-## v1.0
-
-## TODO items
-
-### Error stream
-
-* Goal: Provide **standardized concept and config syntax to handle broken events** to users
-* Design:
-  * Route broken events (which caused a exception in `emit` of output plugins) to a special built-in label
-  * Provide a base class or mix-in for plugin developers
-  * Don't use `chain` any more
-* Implementation:
-  * EventRouter catches an exception and calls [@error_handle_collector.emit](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102)
-  * Optionally, output plugins can call directly `@error_handle_collector.emit`.
-    * In this case, output plugins should not throw an exception.
-    * This is necessary if only part of multiple events in a EventStream are broken.
-    * In other words, output plugins need to call handle exceptions appropriately if they have optimization to handle multiple events at once.
 
 ### ServerEngine
 
@@ -84,3 +64,25 @@ Odd number is development version
   * Create a new Buffer class
   * Create a new buffered output class (in Fluentd::plugin namespace?)
   * Create an adaptor code into old buffered output class to use the new Buffer class
+
+## v0.15 (TBD)
+
+## v1.0 (2015 spring / summer)
+
+Finalized v0.12 and v0.14 changes, v1.0 will be released.
+
+## TODO items
+
+### Error stream
+
+* Goal: Provide **standardized concept and config syntax to handle broken events** to users
+* Design:
+  * Route broken events (which caused a exception in `emit` of output plugins) to a special built-in label
+  * Provide a base class or mix-in for plugin developers
+  * Don't use `chain` any more
+* Implementation:
+  * EventRouter catches an exception and calls [@error_handle_collector.emit](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/event_router.rb#L102)
+  * Optionally, output plugins can call directly `@error_handle_collector.emit`.
+    * In this case, output plugins should not throw an exception.
+    * This is necessary if only part of multiple events in a EventStream are broken.
+    * In other words, output plugins need to call handle exceptions appropriately if they have optimization to handle multiple events at once.
