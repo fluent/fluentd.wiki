@@ -25,7 +25,7 @@ This project requires a complete implementation of a Fluentd UI based on Ruby la
 
 The student applying to this project, requires previous knowledge of C# language. The Library must be full documented and contain several examples of the usage to demonstrate it capabilities. The required features are the following:
 
-
+ - The core library must support the [MsgPack](http://msgpack.org) format, binary communication with Fluentd is fundamental for performance and network bandwidth reduction reasons. 
 
 ## Fluentd Core Profiling stack
 
