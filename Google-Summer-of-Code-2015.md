@@ -2,6 +2,10 @@ The following page describe the project ideas that students can develop with our
 
 ## Fluentd UI
 
+### Difficulty: medium
+### Tags: C Ruby, Ruby, JSON, Web Services
+### Description: the Fluentd service is a complete command line service, but there are some cases where a UI is required to handle multiple instances 
+
 ## C# Logger Library
 
 ## Fluentd Core Profiling stack
