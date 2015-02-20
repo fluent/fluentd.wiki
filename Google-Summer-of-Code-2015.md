@@ -1,1 +1,4 @@
-still filling the info
+The following page describe the project ideas that students can develop with our mentors and community in general. Keep in mind that for us the communication is a fundamental key and when applying you have to be very detailed about how do you plan to approach the project.
+
+## Fluentd UI
+
