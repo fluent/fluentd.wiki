@@ -6,7 +6,8 @@ __Difficulty__: medium
 
 __Tags__: C Ruby, Ruby, JSON, Web Services
 
-### Description
+__Description__
+
 the Fluentd service is a complete command line service, but there are some cases where a UI is required to handle multiple instances 
 
 ## C# Logger Library
