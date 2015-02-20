@@ -27,9 +27,11 @@ The student applying to this project, requires previous knowledge of C# language
 
  - The core library must support the [MsgPack](http://msgpack.org) format, binary communication with Fluentd is fundamental for performance and network bandwidth reduction reasons. 
 
- - Library must be capable to perform network operations with the main [Fluentd](http://fluentd.org) service, it needs to support TCP_FASTOPEN options for Linux and offer KeepAlive persisten connection type.
+ - Library must be capable to perform network operations with the main [Fluentd](http://fluentd.org) service, it needs to support TCP_FASTOPEN options for Linux and offer KeepAlive persistent connection feature.
 
- - 
+ - On the networking side, it must be capable to handle lost connection issues and detect latency problems, offering a set of callbacks to notify and let the caller take decisions over that.
+
+ - Thread Mode Engine: this optional mode, aims to let the developer start a logger instance that runs in a service mode, it needs to be asynchronous and use lock-free features when handling global data structures.
 
 ## Fluentd Core Profiling stack
 
