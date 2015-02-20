@@ -71,4 +71,4 @@ __Description__
 
 A [Fluentd](http://fluentd.org) cluster mode aims to add the feature that each instance can talk to each other and behave like a full cluster. The expectations is that a [Fluentd](http://fluentd.org) cluster can support the following features:
 
- - Auto Balancing: as a data collector, 
+ - Auto Balancing: as a data collector, the common load and input data is high. The Auto balancing mode aims to be aware about Fluentd neighbors and delegate the processing requirements to them. This can be done through different balancing options metrics and criteria such as: last recently used, less loaded service 
