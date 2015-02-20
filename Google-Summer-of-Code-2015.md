@@ -27,6 +27,10 @@ The student applying to this project, requires previous knowledge of C# language
 
  - The core library must support the [MsgPack](http://msgpack.org) format, binary communication with Fluentd is fundamental for performance and network bandwidth reduction reasons. 
 
+ - Library must be capable to perform network operations with the main [Fluentd](http://fluentd.org) service, it needs to support TCP_FASTOPEN options for Linux and offer KeepAlive persisten connection type.
+
+ - 
+
 ## Fluentd Core Profiling stack
 
 ## Fluentd Cluster mode
