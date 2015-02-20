@@ -63,7 +63,12 @@ This is a very hard project and before to apply for it the student needs to unde
 
 ## Fluentd Cluster mode
 
-A [Fluentd](http://fluentd.org) cluster mode aims to add the feature that each instance can talk to each other and perform different cluster capabilities such as balancing, fail over, routing 
+__Difficulty__: High
 
+__Tags__: C, C Ruby, Valgrind, pprof, Kcachegrind
 
+__Description__
 
+A [Fluentd](http://fluentd.org) cluster mode aims to add the feature that each instance can talk to each other and behave like a full cluster. The expectations is that a [Fluentd](http://fluentd.org) cluster can support the following features:
+
+ - Auto Balancing: as a data collector, 
