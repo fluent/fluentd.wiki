@@ -2,3 +2,12 @@ The following page describe the project ideas that students can develop with our
 
 ## Fluentd UI
 
+## C# Logger Library
+
+## Fluentd Core Profiling stack
+
+## Fluentd Cluster mode
+
+
+
+
