@@ -37,6 +37,8 @@ The student applying to this project, requires previous knowledge of C# language
 
 ## Fluentd Core Profiling stack
 
+Despite [Fluentd](http://fluentd.org) is a very fast log collector made in C Ruby, sometimes based on third party plugins for _inputs_ or _outputs_, may affect it performance. We aim to implement a preventive mechanism where [Fluentd](http://fluentd.org) uses can s
+
 ## Fluentd Cluster mode
 
 
