@@ -3,6 +3,7 @@ The following page describe the project ideas that students can develop with our
 ## Fluentd UI
 
 __Difficulty__: medium
+
 __Tags__: C Ruby, Ruby, JSON, Web Services
 
 ### Description
