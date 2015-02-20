@@ -77,4 +77,6 @@ A [Fluentd](http://fluentd.org) cluster mode aims to add the feature that each i
 
  - Master/Slave: the Fluentd instances can be _Master_ or _Slaves_, also a master have the capability to switch a Slave mode.
 
- - Remote configuration: 
+ - Remote configuration: a master node must be able to push a configuration to a slave. The slave must be able to disable old configuration rules and apply the new ones without discard any active connection. This is a hard requirement and adds a lot of complexity.
+
+The cluster mode project requires the student to know about Networking and TCP in general. The design and architecture of the implementation of this project 
