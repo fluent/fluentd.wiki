@@ -63,6 +63,7 @@ This is a very hard project and before to apply for it the student needs to unde
 
 ## Fluentd Cluster mode
 
+A [Fluentd](http://fluentd.org) cluster mode aims to add the feature that each instance can talk to each other and perform different cluster capabilities such as balancing, fail over, routing 
 
 
 
