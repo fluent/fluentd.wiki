@@ -45,6 +45,8 @@ The profiling stack project for [Fluentd](http://fluentd.org), needs to add the 
 
  - Profiling for our context means gather metrics and timings associated to key calls of the stack. This cover from the Networking inputs, Routing, Filtering and Outputs. The software must be able to report where the bottleneck is. 
 
+ - The output data needs to be compatible with common formats, one example is the _Valgrind_ format through the __callgrind__ tool.
+
 ## Fluentd Cluster mode
 
 
