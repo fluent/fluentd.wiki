@@ -6,7 +6,7 @@ If you have your own idea for our organization, please let us know. Once you pro
 
 # Who should apply ?
 
-We look for motivate students who want to learn and improve their hard and soft skills. Google Summer of code it's not just about programming, but also about communication and integration with the community. Our project is widely used, we have more than 200.000 downloads and our expectation is that you deliver a high quality work. This is challenging and you should receive all our support, if you feel you are the right one please apply, we encourage all motivated people to join us.
+We look for motivate students who want to learn and improve their hard and soft skills. Google Summer of code it's not just about programming, but also about communication and integration with the community. Our project is widely used, we have more than 200.000 downloads and our expectation is that you deliver a high quality work. On this challenge you will receive all our support, if you feel you are the right one please apply, we encourage all motivated people to join us.
 
 # Project Ideas
 
