@@ -81,4 +81,4 @@ A [Fluentd](http://fluentd.org) cluster mode aims to add the feature that each i
 
 The cluster mode project requires the student to know about Networking and TCP in general. The design and architecture of the implementation of this project needs to take in consideration all requirements described and be open enough to be extended as required.
 
-All messaging between the Cluster nodes must use the [MsgPack](http://msgpack.org), that means that you aim to implement a __in_cluster__ input plugin 
+All messaging between the Cluster nodes must use the [MsgPack](http://msgpack.org) data format, that means that you aim to implement a __in_cluster__ input plugin and implement the cluster language on top of that. 
