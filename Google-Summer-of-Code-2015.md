@@ -21,6 +21,12 @@ This project requires a complete implementation of a Fluentd UI based on Ruby la
 
 ## C# Logger Library
 
+__Difficulty__: medium
+
+__Tags__: C, C Ruby, Documentation, Markdown, Networking
+
+__Description__
+
 [Fluentd](http://fluentd.org) is not just a data collector, it's also a complete ecosystem where different tools for different targets are provided. At the moment there is a missing component that we aim to implement: the __C# Logger Library__. 
 
 The student applying to this project, requires previous knowledge of C# language. The Library must be full documented and contain several examples of the usage to demonstrate it capabilities. The required features are the following:
@@ -36,6 +42,12 @@ The student applying to this project, requires previous knowledge of C# language
  - Documentation: the library must be fully documented and with examples as stated before. This topic is fundamental for it adoption.
 
 ## Fluentd Core Profiling stack
+
+__Difficulty__: Hight
+
+__Tags__: C, C Ruby, Valgrind, pprof, Kcachegrind
+
+__Description__
 
 Despite [Fluentd](http://fluentd.org) is a very fast log collector made in C Ruby, sometimes  third party plugins for _inputs_ or _outputs_, may affect it performance. We aim to implement a preventive mechanism where [Fluentd](http://fluentd.org) uses can detect these easily and perform performance reports with real data. 
 
