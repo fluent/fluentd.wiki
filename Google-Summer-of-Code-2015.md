@@ -14,8 +14,10 @@ This project requires a complete implementation of a Fluentd UI based on Ruby la
 
  - Handle Fluentd configuration schemas (sources and matches).
  - Import Fluentd library and perform basic administration tasks such as start, stop, restart.
+ - Import and Export configuration to different formats (e.g: JSON)
+ - Templates support: templates aims to simplify the configuration when connecting with different services sush as Logstash, MongoDB, Elastic search. The number of templates and details will be defined later, the important idea is the engine to handle that capability.
  - On the design part, it must use Twitter Bootstrap and be Mobile friendly. 
-
+ - 
 ## C# Logger Library
 
 ## Fluentd Core Profiling stack
