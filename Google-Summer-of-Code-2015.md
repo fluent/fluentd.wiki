@@ -8,7 +8,13 @@ __Tags__: C Ruby, Ruby, JSON, Web Services
 
 __Description__
 
-the Fluentd service is a complete command line service, but there are some cases where a UI is required to handle multiple instances and perform complex configurations. Fluentd support many type of inputs and output data and recent version support specific filters to alter the data content. Having a UI aims to simplify the general overview of the Fluentd service instance 
+the Fluentd service is a complete command line service, but there are some cases where a UI is required to handle multiple instances and perform complex configurations. Fluentd support many type of inputs and output data and recent version support specific filters to alter the data content. Having a UI aims to simplify the general overview of the Fluentd service instance.
+
+This project requires a complete implementation of a Fluentd UI based on Ruby language with the following requirements:
+
+ - Handle Fluentd configuration schemas (sources and matches).
+ - Import Fluentd library and perform basic administration tasks such as start, stop, restart.
+ - On the design part, it must use Twitter Bootstrap and be Mobile friendly. 
 
 ## C# Logger Library
 
