@@ -1,5 +1,9 @@
 The following page describe the project ideas that students can develop with our mentors and community in general. Keep in mind that for us the communication is a fundamental key and when applying you have to be very detailed about how do you plan to approach the project.
 
+Please review the skills required for each project, if you have any doubt please reach us on our [Mailing List](https://groups.google.com/forum/#!forum/fluentd), we are pretty open to discuss the ideas and comments are always welcome.
+
+If you have your own idea for our organization, please let us know. Once you propose it, our mentors team will evaluate and get back to you with some feedback, but always keep in mind that the ideas proposed here are our priority based on our community feedback.
+
 ## Fluentd UI
 
 __Difficulty__: medium
