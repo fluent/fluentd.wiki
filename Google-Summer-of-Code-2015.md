@@ -59,6 +59,8 @@ The profiling stack project for [Fluentd](http://fluentd.org), needs to add the 
 
  - The output data needs to be compatible with common formats, one example is the _Valgrind_ format through the __callgrind__ tool.
 
+This is a very hard project and before to apply for it the student needs to understand the [Fluentd](http://fluentd.org) internals, the suggestion is to write some __Input__ and __Output__ plugins, as well play with different configuration schemas. It needs good research skills.
+
 ## Fluentd Cluster mode
 
 
