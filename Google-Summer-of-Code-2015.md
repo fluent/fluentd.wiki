@@ -17,8 +17,15 @@ This project requires a complete implementation of a Fluentd UI based on Ruby la
  - Import and Export configuration to different formats (e.g: JSON)
  - Templates support: templates aims to simplify the configuration when connecting with different services sush as Logstash, MongoDB, Elastic search. The number of templates and details will be defined later, the important idea is the engine to handle that capability.
  - On the design part, it must use Twitter Bootstrap and be Mobile friendly. 
- - 
+ - The complete implementation must use Ruby libraries and cannot use sources that are not part of the Ruby ecosystem
+
 ## C# Logger Library
+
+[Fluentd](http://fluentd.org) is not just a data collector, it's also a complete ecosystem where different tools for different targets are provided. At the moment there is a missing component that we aim to implement: the __C# Logger Library__. 
+
+The student applying to this project, requires previous knowledge of C# language. The Library must be full documented and contain several examples of the usage to demonstrate it capabilities. The required features are the following:
+
+
 
 ## Fluentd Core Profiling stack
 
