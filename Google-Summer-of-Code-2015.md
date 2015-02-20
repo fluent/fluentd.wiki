@@ -71,6 +71,10 @@ __Description__
 
 A [Fluentd](http://fluentd.org) cluster mode aims to add the feature that each instance can talk to each other and behave like a full cluster. The expectations is that a [Fluentd](http://fluentd.org) cluster can support the following features:
 
- - Auto Balancing: as a data collector, the common load and input data may be high. The Auto balancing mode aims to be aware about Fluentd neighbors and delegate the processing requirements to them. This can be done through different balancing options metrics and criteria such as: last recently used, less loaded service. 
+ - Auto Balancing: as a data collector, the common load and input data may be high. The Auto balancing mode aims to be aware about Fluentd neighbors and delegate the processing requirements to them. This can be done through different balancing options metrics and criteria such as: last recently used, less overloaded service. 
 
  - Fail over: a connection should never fail, if some connection cannot be handled because our slaves (or delegated) services are not alive, perform buffering from that request and re-try once the service get aware about some service instance that can fullfill the requirement.
+
+ - Master/Slave: the Fluentd instances can be _Master_ or _Slaves_, also a master have the capability to switch a Slave mode.
+
+ - Remote configuration: 
