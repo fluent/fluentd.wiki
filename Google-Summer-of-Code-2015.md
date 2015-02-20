@@ -65,7 +65,7 @@ This is a very hard project and before to apply for it the student needs to unde
 
 __Difficulty__: High
 
-__Tags__: C, C Ruby, Valgrind, pprof, Kcachegrind
+__Tags__: C, C Ruby, Networking, TCP, High Availability, Cluster techniques
 
 __Description__
 
