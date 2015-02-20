@@ -33,6 +33,8 @@ The student applying to this project, requires previous knowledge of C# language
 
  - Thread Mode Engine: this optional mode, aims to let the developer start a logger instance that runs in a service mode, it needs to be asynchronous and use lock-free features when handling global data structures.
 
+ - Documentation: the library must be fully documented and with examples as stated before. This topic is fundamental for it adoption.
+
 ## Fluentd Core Profiling stack
 
 ## Fluentd Cluster mode
