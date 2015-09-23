@@ -17,7 +17,7 @@ Maybe including partially Error Stream support because Error Stream is a part of
 
 Odd number is development version
 
-## v0.14 (2015 Spring)
+## v0.14 (2015 fall/winter)
 
 ### Actor
 
@@ -51,9 +51,8 @@ Odd number is development version
   * SocketManager listens TCP/UDP sockets in the parent process of ServerEngine
     * Child processes requests the parent process to listen a TCP/UDP socket
     * The parent process listens a new socket and passes its file descriptor to the child process
-* Implementation:
-  * On Linux: [v11/SocketManager](https://github.com/fluent/fluentd/blob/v11/lib/fluentd/socket_manager/unix.rb)
-  * On Windows: TODO. Keywords: [WSADuplicateSocket](http://msdn.microsoft.com/en-us/library/windows/desktop/ms740478(v=vs.85).aspx), [ffi](https://github.com/ffi/ffi/wiki/Windows-Examples)
+
+https://github.com/naritta/fluentd/tree/socket-manager
 
 ### New Buffer API
 
@@ -65,9 +64,19 @@ Odd number is development version
   * Create a new buffered output class (in Fluentd::plugin namespace?)
   * Create an adaptor code into old buffered output class to use the new Buffer class
 
+https://github.com/fluent/fluentd/pull/562
+
+### Sub-second support
+
+https://github.com/fluent/fluentd/pull/653
+
+### Windows support
+
+https://github.com/fluent/fluentd/pull/674
+
 ## v0.15 (TBD)
 
-## v1.0 (2015 spring / summer)
+## v1.0 (2015 winter/2016 spring)
 
 Finalized v0.12 and v0.14 changes, v1.0 will be released.
 
