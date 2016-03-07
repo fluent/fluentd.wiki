@@ -1,0 +1,37 @@
+This is the list about what should be done before v0.14.0 release.
+
+## Plugin API
+
+ * move plugin dictionary to registry
+ * separate PluginId from config.rb
+ * add Fluent::Plugin::Base
+ * add Fluent::Plugin::Input, Fluentd::Plugin::Buffer, Fluent::Plugin::Output
+ * move Parser/Formatter/* to Fluent::Plugin (`lib/fluent/plugin`)
+ * make Fluent::Input,Output,Buffer,Parser,Formatter as compatibility layer for Fluent::Plugin::*
+ * check compatibility for tests
+ * add new test driver on Flunet::Test::Driver::*
+
+## Plugin Storage
+
+ * add base class and define API
+ * add configuration params on system config (depends on PluginSupport API)
+
+## Plugin Support API
+
+ * EventEmitter
+ * Storage (make it possible to handle 2 or more storages if needed)
+ * Timer
+ * Thread
+ * EventLoop
+ * TCPServer
+ * UDPServer
+ * SSLServer
+ * Socket
+ * ChildProcess
+
+## Plugin Re-implementation
+
+ * in/out forward plugin (including merge of secure-forward features)
+ * exec_filter plugin
+ * other built-in plugins (ok after v0.14.0)
+ * rewrite tests w/ new test drivers, w/o troublesome sleeps
