@@ -128,7 +128,7 @@ ServerEngine.create(Fluent::ServerModule, Fluent::WorkerModule) do
 end
 ```
 
-* ServerModule calls the block when Daemon, Supervisor, and Server are created (3 times). it might be better to have cache.
+* ServerModule calls the block when Daemon, Supervisor, and Server are created (3 times). it might be better to have cache (e.g. reuse previous config if last load time is within 5 seconds and mtime of the config file is not changed).
 
 * ServerModule initializes SocketManager (not supervisor) so that restarting fluentd closes all sockets.
 
