@@ -13,7 +13,7 @@ This is the list about what should be done before v0.14.0 release.
 
 ## Plugin Storage
 
- * add base class and define API
+ * add base class and define API (on Fluent::Plugin::Storage)
  * add configuration params on system config (depends on PluginSupport API)
 
 ## Plugin Support API
