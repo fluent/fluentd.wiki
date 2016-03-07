@@ -92,21 +92,45 @@ end
 ```
 
   * user code will be like:
-      * config[:windows_daemon_cmdline] = `[ServerEngine.ruby_bin_path, File.join(File.dirname(__FILE__), "fluentd", "daemon.rb"), MyServer.name, MyWorker.name, config_path]`
+      * config[:windows_daemon_cmdline] = `[ServerEngine.ruby_bin_path, File.join(File.dirname(__FILE__), "fluentd", "daemon.rb"), MyServer.name, MyWorker.name, config_path, js]`
       * daemon.rb:
 
 ```ruby
 require 'serverengine'
 require 'fluentd'
-ServerEngine::Daemon.run_server(const_get(ARGV[0]), const_get(ARGV[1])) { Fluentd.load_config(ARGV[2])) }
+ServerEngine::Daemon.run_server(const_get(ARGV[0]), const_get(ARGV[1])) { Fluentd.load_config(ARGV[2], JSON.parse(ARGV[3]))) }
 ```
 
-## Worker processes (symmetric)
+## Worker processes
 
 * Use `worker_type: "spawn"`
 
 * maybe add something similar to Daemon.run_server for convenience
 
+* ServerEngine loads configuration by calling a block given to `ServerEngine.create`. So, Fluentd gives a proc that loads a fluentd.config and convert it to ServerEngine config:
+
+```ruby
+def Fluentd.load_config(path, overwrite_params_parsed_from_cmdline)
+  fluentd_conf = Fluent::Config.parse(...)
+  system_config = ...
+  se_config = {
+    worker_type: "spawn",
+    log_level: system_config.log_level,
+    ...,
+    windows_daemon_cmdline: [ServerEngine.ruby_bin_path, File.join(File.dirname(__FILE__), "fluentd", "daemon.rb"), MyServer.name, MyWorker.name, path, JSON.dump(overwrite_params_parsed_from_cmdline)]
+    fluentd: fluentd_conf,
+  }
+  return se_config
+end
+
+ServerEngine.create(Fluent::ServerModule, Fluent::WorkerModule) do
+  Fluentd.load_config(path, overwrite_parameters_from_cmdline)
+end
+```
+
+* ServerModule calls the block when Daemon, Supervisor, and Server are created (3 times).
+
+* ServerModule initializes SocketManager (not supervisor) so that restarting fluentd closes all sockets.
 
 ## Misc
 
