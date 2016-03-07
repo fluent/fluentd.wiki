@@ -106,3 +106,8 @@ ServerEngine::Daemon.run_server(const_get(ARGV[0]), const_get(ARGV[1])) { Fluent
 * Use `worker_type: "spawn"`
 
 * maybe add something similar to Daemon.run_server for convenience
+
+
+## Misc
+
+* Daemon.change_privilege needs to use Etc instead of id command so that it can work on windows
