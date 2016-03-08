@@ -3,7 +3,7 @@ This is the list about what should be done before v0.14.0 release.
 ## Plugin API
 
  * move plugin dictionary to registry
- * separate PluginId from config.rb
+ * separate PluginId from config.rb ([pull/832](https://github.com/fluent/fluentd/pull/832))
  * add Fluent::Plugin::Base
  * add Fluent::Plugin::Input, Fluentd::Plugin::Buffer, Fluent::Plugin::Output
  * move Parser/Formatter/* to Fluent::Plugin (`lib/fluent/plugin`)
