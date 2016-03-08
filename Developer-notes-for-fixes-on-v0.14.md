@@ -43,6 +43,9 @@ These sections are ordered with consideration about dependency for each items.
 
 * in_http test fix to check HTTP keepalive is enabled explicitly
   * https://github.com/fluent/fluentd/commit/67f9825853a692d99075e9e67d0a87272f4a19ed
+* in_http: character cases of response header
+  * https://github.com/fluent/fluentd/pull/562#discussion_r52134343
+  * https://github.com/fluent/fluentd/pull/562#discussion_r52134369
 * make process global constants obsoleve in `fluent/env`
   * https://github.com/fluent/fluentd/commit/bee2e5ea16dbac6bee139bc76e573ed59e4b2808
   * https://github.com/fluent/fluentd/commit/0d4bde5edb599f5d7cfeaeaae23ffc26c84ca742
