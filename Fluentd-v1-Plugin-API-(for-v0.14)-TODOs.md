@@ -10,6 +10,7 @@ This is the list about what should be done before v0.14.0 release.
  * make Fluent::Input,Output,Buffer,Parser,Formatter as compatibility layer for Fluent::Plugin::*
  * check compatibility for tests
  * add new test driver on Flunet::Test::Driver::*
+ * add plugin template and plugin generator command (not needed for v0.14.0)
 
 ## Plugin Storage
 
