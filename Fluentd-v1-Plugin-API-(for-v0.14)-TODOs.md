@@ -14,9 +14,11 @@ This is the list about what should be done before v0.14.0 release.
 ## Plugin Storage
 
  * add base class and define API (on Fluent::Plugin::Storage)
- * add configuration params on system config (depends on PluginSupport API)
+ * add configuration params on system config (depends on PluginHelper API)
 
-## Plugin Support API
+## Plugin Helper API
+
+It was called as **PluginSupport** API, but PluginHelper looks better now. (`lib/fluent/plugin_helper`)
 
  * EventEmitter
  * Storage (make it possible to handle 2 or more storages if needed)
