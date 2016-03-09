@@ -1,10 +1,10 @@
-# Flutned Forward Protocol Specification (v1)
+# Flutned Forward Protocol Specification (v0)
 
 **This page is now under construction.**
 
 This is a protocol specification for Fluentd `forward` input/output plugins. This protocol is also used by fluent-logger software, and many other software in ecosystem (e.g., Docker logging driver for Fluentd).
 
-This protocol version is v1, and will not be changed until and between Fluentd v1.
+This protocol version is v0. This spec is supported by Fluentd `v0.10` and `v0.12`, and will be changed at `v0.14` (it will be versioned as protocol version `v1`). 
 
 ### Abstract
 
@@ -14,40 +14,45 @@ This specification describes an the fluentd forward protocol, which is used to f
 
 The keywords "MUST", "MUST NOT", "SHOULD", "SHOULD NOT" and "MAY" in this document are to be interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119). The following terms are also used:
 
-- client: an endpoint that sends event records. `out_forward` plugin is the reference client implementation shipped with the fluentd distribution.
-- server: an endpoint that receives event records. `in_forward` plugin is the reference server implementation shipped with the fluentd distribution.
+- event: a virtual set of tag, time and record. tag MAY be shared by 2 or more events in actual representation if these events have same tag.
+- client: an endpoint that sends events. `out_forward` plugin is the reference client implementation shipped with the fluentd distribution.
+- server: an endpoint that receives events. `in_forward` plugin is the reference server implementation shipped with the fluentd distribution.
 - connection: a TCP connection between two endpoints.
 - [msgpack](https://github.com/msgpack/msgpack/blob/master/spec.md): a light weight binary representation of serialized objects.
 
-### Fluentd Foward Client
+### Heartbeat Message
 
-- Client sends a msgpack `array` which contains one or more event records to the server through TCP connection.
+TBD
+
+### Fluentd Forward Client
+
+- Client sends a msgpack `array` which contains one or more events to the server through TCP connection.
 - Client MUST choose a carrier mode from three: `Message`, `Forward` and `PackedForward` described below.
 - Client MAY send a msgpack `nil` value for heartbeat health check usage without any event record payload.
-- Client MAY send multiple msgpack `array`s on a single connection, continuaslly.
+- Client MAY send multiple msgpack `array`s on a single connection, continuously.
 
-### Fluentd Foward Server
+### Fluentd Forward Server
 
 - Server MUST receive one or more msgpack `array`s from the client through TCP connection.
 - Server MUST detect the carrier mode by inspecting the second element of the array.
 - Server SHOULD ignore any request value other than `array` format.
-- Note: In addition to the three carrier modes, `in_forward` plugin also accepts JSON representation of a single event record for convenience. It detect it by the first byte of the request.
+- Note: In addition to the three carrier modes, `in_forward` plugin also accepts JSON representation of a single event for convenience. It detect it by the first byte of the request.
 
 ### Message Mode
 
-It carries a single event record.
+It carries just a event.
 
-- `tag` is a string separated with '.' (e.g. myapp.access) to categorize event records.
-- `time` is a number of seconds since Unix epoch per default. Since the fluentd v0.xx.xx, `EventTime` MAY send nanosecond precision of `time` with msgpack `ext` format of type 0 is used when `time_as_integer` is `false`. Server SHOULD accept both formats.
+- `tag` is a string separated with '.' (e.g. myapp.access) to categorize events.
+- `time` is a number of seconds since Unix epoch.
 - `record` is key-value pairs of the event record.
-- `option` is optional. See below.
+- `option` is optional key-value pairs, to bring data to control servers' behavior.
 
 name | Ruby type | msgpack fromat | content
 --- | --- | --- | ---
 tag | String |str | tag name
 time | Integer \| EventTime| int \| ext | Unix time (second)
-record | Object | map | event payload
-option | Object | map | option (optional)
+record | Hash | map | pairs of keys(String) and values(Object, serializable into msgpack)
+option | Hash | map | option (optional)
 
 ```json
 [
@@ -58,11 +63,13 @@ option | Object | map | option (optional)
 ]
 ```
 
+NOTE for v1 protocol: time MAY be a representation of `EventTime`, which has nanosecond precision of `time` with msgpack `ext` format of type 0 is used when `time_as_integer` is `false`. Server SHOULD accept both formats.
+
 ### Forward Mode
 
 It carries a series of events as a msgpack `array` on a single request.
 
-name | Ruby type | msgpack fromat | content
+name | Ruby type | msgpack format | content
 --- | --- | --- | ---
 tag | String | str | tag name
 entries | MultiEventStream | array | list of Entry
@@ -86,10 +93,10 @@ It carries a series of events as a msgpack binary on a single request.
 
 - `entries` is a binary chunk of `MessagePackEventStream` which contains multiple raw msgpack representations of `Entry`.
 - Client SHOULD send a `MessagePackEventStream` as msgpack `bin` format as it's a binary representation.
-- Client MAY send a `MessagePackEventStream` as msgpack `str` format by compatibility reasons.
+- Client MAY send a `MessagePackEventStream` as msgpack `str` format for compatibility reasons.
 - Server MUST accept both formats of `bin` and `str`.
-- Server MAY decode individual event records on demand but not on a time of request. It means it MAY costs less, compared to `Forward` mode, when decoding is not needed by any plugins.  
-- Note: `out_forward` plugin sends event records by the `PackedForward` mode. It encloses event records with msgpack `str` format instead of `bin` format for a backward compatibility reason.
+- Server MAY decode individual events on demand but MAY NOT do right after request arrival. It means it MAY costs less, compared to `Forward` mode, when decoding is not needed by any plugins.  
+- Note: `out_forward` plugin sends events by the `PackedForward` mode. It encloses event records with msgpack `str` format instead of `bin` format for a backward compatibility reason.
 
 name | Ruby type | msgpack format | content
 --- | --- | --- | ---
@@ -107,12 +114,12 @@ option | Object | map | option (optional)
 
 ### Entry 
 
-It's the event record format used in `Forward` and `PackedForward` mode.
+Entry is an `array` representation of pairs of time and record, used in `Forward` and `PackedForward` mode.
 
 name | Ruby type | msgpack fromat | content
 --- | --- | --- | ---
 time | Integer \| EventTime| int \| ext | Unix time (second)
-record | Object | map | event payload
+record | Hash | map | pairs of keys(String) and values(Object, serializable into msgpack)
 
 ### Option
 
@@ -129,7 +136,7 @@ It carries an optional meta data for the request.
 ### Response
 
 - Server SHOULD close the connection silently with no response when the `chunk` option is not sent.
-- `ack`: Server SHOULD respond `ack` when the `chunk` option is sent by client. The `ack` response value MUST be the same value given by `chunk` option from client. Client SHOULD retry to send event records later when the request has a `chunk` but the response has no `ack`.
+- `ack`: Server MUST respond `ack` when the `chunk` option is sent by client. The `ack` response value MUST be the same value given by `chunk` option from client. Client SHOULD retry to send events later when the request has a `chunk` but the response has no `ack`.
 
 ```json
 {"ack": "p8n9gmxTQVC8/nh2wlKKeQ=="}
