@@ -51,7 +51,7 @@ name | Ruby type | msgpack fromat | content
 --- | --- | --- | ---
 tag | String |str | tag name
 time | Integer \| EventTime| int \| ext | Unix time (second)
-record | Hash | map | pairs of keys(String) and values(Object, serializable into msgpack)
+record | Hash | map | pairs of keys(String) and values(Object)
 option | Hash | map | option (optional)
 
 ```json
@@ -119,7 +119,7 @@ Entry is an `array` representation of pairs of time and record, used in `Forward
 name | Ruby type | msgpack fromat | content
 --- | --- | --- | ---
 time | Integer \| EventTime| int \| ext | Unix time (second)
-record | Hash | map | pairs of keys(String) and values(Object, serializable into msgpack)
+record | Hash | map | pairs of keys(String) and values(Object)
 
 ### Option
 
