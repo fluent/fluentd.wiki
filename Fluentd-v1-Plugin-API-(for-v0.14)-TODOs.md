@@ -28,13 +28,14 @@ It was called as **PluginSupport** API, but PluginHelper looks better now. (`lib
  * EventLoop
  * TCPServer
  * UDPServer
- * SSLServer
+ * SSLServer (ok after v0.14.0)
  * Socket
  * ChildProcess
 
 ## Plugin Re-implementation
 
- * in/out forward plugin (including merge of secure-forward features)
+ * in/out forward plugin (including merge of secure-forward authorization/authentication features)
  * exec_filter plugin
+ * supporting SSL/TLS transporting by in/out forward (ok after v0.14.0)
  * other built-in plugins (ok after v0.14.0)
  * rewrite tests w/ new test drivers, w/o troublesome sleeps
