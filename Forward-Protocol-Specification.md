@@ -20,9 +20,12 @@ The keywords "MUST", "MUST NOT", "SHOULD", "SHOULD NOT" and "MAY" in this docume
 - connection: a TCP connection between two endpoints.
 - [msgpack](https://github.com/msgpack/msgpack/blob/master/spec.md): a light weight binary representation of serialized objects.
 
-### Heartbeat Message
+### UDP Heartbeat Message
 
-TBD
+- Client MAY send UDP packets to the same port of connection, to check existence of Servers.
+- Server SHOULD listen the same port of connection, and SHOULD respond to source address when heartbeat message arrived.
+
+UDP heartbeat message SHOULD be a byte of `0x00` in both of Client and Server. 
 
 ### Fluentd Forward Client
 
