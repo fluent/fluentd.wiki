@@ -8,7 +8,7 @@ This protocol version is v0. This spec is supported by Fluentd `v0.10` and `v0.1
 
 ### Abstract
 
-This specification describes an the fluentd forward protocol, which is used to forward event records.
+This specification describes the fluentd forward protocol, which is used to transport events from hosts to hosts over network.
 
 ###  Terminology
 
