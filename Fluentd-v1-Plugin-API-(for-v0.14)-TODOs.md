@@ -21,16 +21,20 @@ This is the list about what should be done before v0.14.0 release.
 
 It was called as **PluginSupport** API, but PluginHelper looks better now. (`lib/fluent/plugin_helper`)
 
-Must have:
+Must have 1st bunch:
  * EventEmitter
- * Storage (make it possible to handle 2 or more storages if needed)
  * Timer
  * Thread
  * EventLoop
+ * ChildProcess
+
+Must have plugin storage:
+ * Storage (make it possible to handle 2 or more storages if needed)
+
+Must have 2nd bunch:
+ * Socket
  * TCPServer
  * UDPServer
- * Socket
- * ChildProcess
 
 Nice to have for v0.14.0
  * SSLServer (ok after v0.14.0)
