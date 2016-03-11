@@ -29,6 +29,7 @@ These sections are ordered with consideration about dependency for each items.
 
 * Code styles
  * removing rocket hashs
+   * https://github.com/fluent/fluentd/pull/795
  * keyword arguments
  * test code style with test-unit 3.0
 * Travis definitions
