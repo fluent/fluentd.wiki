@@ -11,6 +11,7 @@ These sections are ordered with consideration about dependency for each items.
 
 * add methods for section.rb for development/debugging
   * https://github.com/fluent/fluentd/commit/8d06747c9f28a56cd9b94d7a0650e94d4f28e971
+    * https://github.com/fluent/fluentd/pull/834
 * add tests for sections about reserved fields
   * https://github.com/fluent/fluentd/commit/68b3758776a85af833de00af403f75f84ff343cc
 * fix for how to overwrite subsection definitions in subclasses
