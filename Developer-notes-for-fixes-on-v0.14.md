@@ -20,6 +20,7 @@ These sections are ordered with consideration about dependency for each items.
   * This fix is NOT enough correct about code, and doesn't have good tests
   * But current behavior is wrong
   * https://github.com/fluent/fluentd/commit/bf21a72bfb6a158124c5dfc45a8606c1937db9c2
+    * https://github.com/fluent/fluentd/pull/844
 * fix formatting for dumping configuration to v1 syntax
   * https://github.com/fluent/fluentd/issues/522
 * configuration Ruby DSL update (not needed for v0.14.0)
