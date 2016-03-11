@@ -14,6 +14,7 @@ These sections are ordered with consideration about dependency for each items.
     * https://github.com/fluent/fluentd/pull/834
 * add tests for sections about reserved fields
   * https://github.com/fluent/fluentd/commit/68b3758776a85af833de00af403f75f84ff343cc
+    * https://github.com/fluent/fluentd/pull/835
 * fix for how to overwrite subsection definitions in subclasses
   * https://github.com/fluent/fluentd/commit/da4f7f613dbd43be41ac66c7f59d787c670f055c
   * This fix is NOT enough correct about code, and doesn't have good tests
