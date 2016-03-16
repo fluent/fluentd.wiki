@@ -48,7 +48,7 @@ These sections are ordered with consideration about dependency for each items.
 * in_http: character cases of response header ([pull/836](https://github.com/fluent/fluentd/pull/836))
   * https://github.com/fluent/fluentd/pull/562#discussion_r52134343
   * https://github.com/fluent/fluentd/pull/562#discussion_r52134369
-* make process global constants obsoleve in `fluent/env`
+* make process global constants obsoleve in `fluent/env` ([pull/854](https://github.com/fluent/fluentd/pull/854))
   * https://github.com/fluent/fluentd/commit/bee2e5ea16dbac6bee139bc76e573ed59e4b2808
   * https://github.com/fluent/fluentd/commit/0d4bde5edb599f5d7cfeaeaae23ffc26c84ca742
 * exec_util: check when IOError occurs with message 'stream closed'
