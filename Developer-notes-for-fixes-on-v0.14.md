@@ -7,6 +7,10 @@ These sections are ordered with consideration about dependency for each items.
 * enforce to use `router.emit`
   * https://github.com/fluent/fluentd/commit/8abdd4ab107a6e188e0c455af7ca736341a96118
 
+## MessagePack
+
+* Check message handling between v0.12(msgpack v0.5) and v0.14(msgpack v0.7)
+
 ## Configuration
 
 * add methods for section.rb for development/debugging ([pull/834](https://github.com/fluent/fluentd/pull/834))
