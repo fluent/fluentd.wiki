@@ -37,7 +37,7 @@ These sections are ordered with consideration about dependency for each items.
 
 ## Tests
 
-* fix test helper to make it easy to get 2 or more unused port
+* fix test helper to make it easy to get 2 or more unused port ([pull/833](https://github.com/fluent/fluentd/pull/833))
   * https://github.com/fluent/fluentd/commit/1f514600f97c3cd9543f5f29f4e70a1465cd8fae
   * this patch needs more change for default `num=1` for compatibility
 
