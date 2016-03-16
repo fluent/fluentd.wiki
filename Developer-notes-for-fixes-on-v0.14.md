@@ -43,7 +43,7 @@ These sections are ordered with consideration about dependency for each items.
 
 ## Plugin Miscellaneous
 
-* in_http test fix to check HTTP keepalive is enabled explicitly
+* in_http test fix to check HTTP keepalive is enabled explicitly ([pull/837](https://github.com/fluent/fluentd/pull/837))
   * https://github.com/fluent/fluentd/commit/67f9825853a692d99075e9e67d0a87272f4a19ed
 * in_http: character cases of response header
   * https://github.com/fluent/fluentd/pull/562#discussion_r52134343
