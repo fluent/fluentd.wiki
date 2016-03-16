@@ -1,10 +1,12 @@
 # Flutned Forward Protocol Specification (v0)
 
-**This page is now under construction.**
-
 This is a protocol specification for Fluentd `forward` input/output plugins. This protocol is also used by fluent-logger software, and many other software in ecosystem (e.g., Docker logging driver for Fluentd).
 
 This protocol version is v0. This spec is supported by Fluentd `v0.10` and `v0.12`, and will be changed at `v0.14` (it will be versioned as protocol version `v1`). 
+
+### Changes
+
+* March 16, 2016: initial release of this specification
 
 ### Abstract
 
