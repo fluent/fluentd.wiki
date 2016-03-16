@@ -9,18 +9,15 @@ These sections are ordered with consideration about dependency for each items.
 
 ## Configuration
 
-* add methods for section.rb for development/debugging
+* add methods for section.rb for development/debugging ([pull/834](https://github.com/fluent/fluentd/pull/834))
   * https://github.com/fluent/fluentd/commit/8d06747c9f28a56cd9b94d7a0650e94d4f28e971
-    * https://github.com/fluent/fluentd/pull/834
-* add tests for sections about reserved fields
+* add tests for sections about reserved fields ([pull/835](https://github.com/fluent/fluentd/pull/835))
   * https://github.com/fluent/fluentd/commit/68b3758776a85af833de00af403f75f84ff343cc
-    * https://github.com/fluent/fluentd/pull/835
-* fix for how to overwrite subsection definitions in subclasses
+* fix for how to overwrite subsection definitions in subclasses ([pull/844](https://github.com/fluent/fluentd/pull/844))
   * https://github.com/fluent/fluentd/commit/da4f7f613dbd43be41ac66c7f59d787c670f055c
   * This fix is NOT enough correct about code, and doesn't have good tests
   * But current behavior is wrong
   * https://github.com/fluent/fluentd/commit/bf21a72bfb6a158124c5dfc45a8606c1937db9c2
-    * https://github.com/fluent/fluentd/pull/844
 * fix formatting for dumping configuration to v1 syntax
   * https://github.com/fluent/fluentd/issues/522
 * configuration Ruby DSL update (not needed for v0.14.0)
@@ -28,8 +25,7 @@ These sections are ordered with consideration about dependency for each items.
 ## Upgrading Ruby to 2.1
 
 * Code styles
- * removing rocket hashs
-   * https://github.com/fluent/fluentd/pull/795
+ * removing rocket hashs ([pull/795](https://github.com/fluent/fluentd/pull/795))
  * keyword arguments
  * test code style with test-unit 3.0
 * Travis definitions
