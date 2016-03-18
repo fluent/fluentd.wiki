@@ -36,7 +36,7 @@ These sections are ordered with consideration about dependency for each items.
 
 ## Logging
 
-* add plugin name and id as a header of plugin log lines
+* add plugin name and id as a header of plugin log lines ([pull/860](https://github.com/fluent/fluentd/pull/860))
   * https://github.com/fluent/fluentd/commit/7a02271e362af9150e272bfac803305dfb94f092
 
 ## Tests
