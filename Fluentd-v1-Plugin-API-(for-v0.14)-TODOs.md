@@ -14,7 +14,7 @@ This is the list about what should be done before v0.14.0 release.
 
 ## Plugin Storage
 
- * add base class and define API (on Fluent::Plugin::Storage)
+ * add base class and define API (on Fluent::Plugin::Storage) ([pull/864](https://github.com/fluent/fluentd/pull/864))
  * add configuration params on system config (depends on PluginHelper API)
 
 ## Plugin Helper API
@@ -28,7 +28,7 @@ Must have 1st bunch: ([pull/843](https://github.com/fluent/fluentd/pull/843))
  * EventLoop
  * ChildProcess
 
-Must have plugin storage:
+Must have plugin storage: ([pull/864](https://github.com/fluent/fluentd/pull/864))
  * Storage (make it possible to handle 2 or more storages if needed)
 
 Must have 2nd bunch:
