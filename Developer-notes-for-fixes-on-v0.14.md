@@ -32,7 +32,7 @@ These sections are ordered with consideration about dependency for each items.
  * removing rocket hashs ([pull/795](https://github.com/fluent/fluentd/pull/795))
  * keyword arguments
  * test code style with test-unit 3.0
-* Travis definitions
+* Travis definitions ([pull/881](https://github.com/fluent/fluentd/pull/881))
 
 ## Logging
 
