@@ -4,7 +4,7 @@ These sections are ordered with consideration about dependency for each items.
 
 ## Engine
 
-* enforce to use `router.emit`
+* enforce to use `router.emit` ([pull/883](https://github.com/fluent/fluentd/pull/883))
   * https://github.com/fluent/fluentd/commit/8abdd4ab107a6e188e0c455af7ca736341a96118
 
 ## MessagePack
