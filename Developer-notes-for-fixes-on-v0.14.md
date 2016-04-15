@@ -57,6 +57,6 @@ These sections are ordered with consideration about dependency for each items.
 * exec_util: check when IOError occurs with message 'stream closed'
   * and apply this patch if needed
   * https://github.com/fluent/fluentd/commit/f69131bb9d24aaa126a3694e9dfb92f7e8dc62fc
-* in_dummy: `suspend` option support (not needed for v0.14.0)
+* in_dummy: `suspend` option support (not needed for v0.14.0) ([pull/900](https://github.com/fluent/fluentd/pull/900))
   * https://github.com/fluent/fluentd/commit/5be758b6202985f201f39b9a77353b82ddf6a0c9
   * it depends on PluginStorage
