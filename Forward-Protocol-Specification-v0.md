@@ -1,4 +1,4 @@
-# Flutned Forward Protocol Specification (v0)
+# Fluentd Forward Protocol Specification (v0)
 
 This is a protocol specification for Fluentd `forward` input/output plugins. This protocol is also used by fluent-logger software, and many other software in ecosystem (e.g., Docker logging driver for Fluentd).
 
