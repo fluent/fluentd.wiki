@@ -31,7 +31,7 @@ Must have 1st bunch: ([pull/843](https://github.com/fluent/fluentd/pull/843))
 Must have plugin storage: ([pull/864](https://github.com/fluent/fluentd/pull/864))
  * Storage (make it possible to handle 2 or more storages if needed)
 
-Must have 2nd bunch:
+Must have 2nd bunch (it depends on ServerEngine integration):
  * Socket
  * TCPServer
  * UDPServer
