@@ -6,8 +6,8 @@ This is the list about what should be done before v0.14.0 release.
  * separate PluginId from config.rb ([pull/832](https://github.com/fluent/fluentd/pull/832))
  * add Fluent::Plugin::Base ([pull/843](https://github.com/fluent/fluentd/pull/843))
  * add Fluent::Plugin::Input, Fluentd::Plugin::Buffer, Fluent::Plugin::Output, Fluent::Plugin::Filter ([pull/866](https://github.com/fluent/fluentd/pull/866)), ([pull/905](https://github.com/fluent/fluentd/pull/905))
- * move Parser/Formatter/* to Fluent::Plugin (`lib/fluent/plugin`)
- * make Fluent::Input,Output,Buffer,Parser,Formatter as compatibility layer for Fluent::Plugin::*
+ * move Parser/Formatter/* to Fluent::Plugin and add compatibility layers (`lib/fluent/plugin`) ([pull/906](https://github.com/fluent/fluentd/pull/906))
+ * make Fluent::Input,Output,Buffer,Filter as compatibility layer for Fluent::Plugin::*
  * check compatibility for tests
  * add new test driver on Flunet::Test::Driver::*
  * add plugin template and plugin generator command (not needed for v0.14.0)
