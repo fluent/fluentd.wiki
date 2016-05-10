@@ -17,7 +17,7 @@ Maybe including partially Error Stream support because Error Stream is a part of
 
 Odd number is development version
 
-## v0.14 (2015 fall/winter)
+## v0.14 (2016 summer)
 
 ### Actor
 
@@ -76,7 +76,7 @@ https://github.com/fluent/fluentd/pull/674
 
 ## v0.15 (TBD)
 
-## v1.0 (2015 winter/2016 spring)
+## v1.0 (2016 fall/2017 earlier)
 
 Finalized v0.12 and v0.14 changes, v1.0 will be released.
 
