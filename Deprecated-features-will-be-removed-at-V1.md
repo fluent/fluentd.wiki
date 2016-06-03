@@ -4,5 +4,6 @@
 - Remove Rubygems 1.7 or earlier support in plugin lookup
 - Old `return time, record` parser API. Use `yield time, record` instead
 - out_forward's `host` and `port`
-- msgpack-ruby 0.4 support. Require 0.5 or later
+- old msgpack-ruby support. Require 0.7 or later
 - Cool.io 1.1.x support. Require 1.2.x or later
+- Remove `detach_process`
