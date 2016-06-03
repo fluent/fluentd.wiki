@@ -1,0 +1,53 @@
+Based on https://github.com/fluent/fluentd/issues/1000
+
+The list below is not sorted with priority. Following items in each sections depends on leading items in many cases (except for Misc).
+
+# Changes proposed for v0.14.x
+
+## Buffer and standard format
+* Make it possible to split a large event stream into 2 ore more smaller chunks even in bulk append
+* Create compressed chunk file buffer
+* Add a field in metadata about record format of buffer chunks
+* Create a plugin only for secondary to dump buffer to file [#873](https://github.com/fluent/fluentd/issues/873)
+* Create a tool to read buffer chunk files with standard format
+
+## Forward plugin & protocol
+* Add `size` to tell the number of events in a message
+* Add `chunk_id` to propagate an unique id in a whole cluster for tracing/auditing
+* Merge authentication/authorization handshake protocol
+* Create Socket/Server plugin helper for TLS
+* Make it possible to handle compressed chunks [#504](https://github.com/fluent/fluentd/issues/504)
+
+## Multi processes & CPU cores
+* Create Socket/Server plugin helper for TCP/UDP
+* Make root path for buffers and storages
+* Enable multi process mode
+* Create Counter API [#858](https://github.com/fluent/fluentd/issues/858) [#855](https://github.com/fluent/fluentd/issues/855)
+* Make it possible to limit buffer bytesize in system wide
+* Change restarting workers to do rolling restart
+
+## Performance optimization
+* Optimize filters by pipelining `#format`
+* Optimize metadata generation in output
+* Optimize extracting placeholders in output
+
+## Misc development tasks
+* Add warnings or limitation for too many buffer chunk_keys to avoid combination explosion
+* Move RecordFilter mixin to lib/fluent/compat
+* Create a plugin helper to inject tag/time into records
+* Create a plugin helper to inject hostname into records [#804](https://github.com/fluent/fluentd/issues/804)
+* Create a plugin helper to handle nested records and add a standard syntax for nested keys (JSONPath?) [#902](https://github.com/fluent/fluentd/issues/902) [#649](https://github.com/fluent/fluentd/issues/649)
+* Create a built-in plugin generator and template
+* Make serverengine log setting configurable (log rotation, etc)
+* Make it configurable what output plugins do for expiration of retries [#898](https://github.com/fluent/fluentd/issues/898)
+
+## Release management
+* Create an automated tests & benchmark for Fluentd core
+* Create an automated tests for well known plugins
+* Create an automated tests for td-agent
+* Create an automated/parallel build process for td-agent
+
+# Changes proposed for v2
+
+* Lazy deserialization hack on event streams and msgpack
+  https://gist.github.com/frsyuki/956850ba7696810904225305c42e9379
