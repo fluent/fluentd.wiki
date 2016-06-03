@@ -51,3 +51,4 @@ The list below is not sorted with priority. Following items in each sections dep
 
 * Lazy deserialization hack on event streams and msgpack
   https://gist.github.com/frsyuki/956850ba7696810904225305c42e9379
+* `<copy>` section
