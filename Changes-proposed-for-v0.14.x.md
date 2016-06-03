@@ -33,6 +33,7 @@ The list below is not sorted with priority. Following items in each sections dep
 
 ## Misc development tasks
 * Add warnings or limitation for too many buffer chunk_keys to avoid combination explosion
+* Create a plugin helper to create parser/formatter
 * Move RecordFilter mixin to lib/fluent/compat
 * Create a plugin helper to inject tag/time into records
 * Create a plugin helper to inject hostname into records [#804](https://github.com/fluent/fluentd/issues/804)
