@@ -27,7 +27,8 @@ The list below is not sorted with priority. Following items in each sections dep
 * Change restarting workers to do rolling restart
 
 ## Performance optimization
-* Optimize filters by pipelining `#format`
+* Add a method to return `time` and `record` on filter plugins (instead of `#format`, with pipeline)
+* Optimize filters by pipelining `#format` (and another)
 * Optimize metadata generation in output
 * Optimize extracting placeholders in output
 
