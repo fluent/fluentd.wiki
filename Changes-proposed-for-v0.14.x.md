@@ -39,6 +39,7 @@ The list below is not sorted with priority. Following items in each sections dep
 * Create a plugin helper to inject tag/time into records
 * Create a plugin helper to inject hostname into records [#804](https://github.com/fluent/fluentd/issues/804)
 * Create a plugin helper to handle nested records and add a standard syntax for nested keys (JSONPath?) [#902](https://github.com/fluent/fluentd/issues/902) [#649](https://github.com/fluent/fluentd/issues/649)
+* Add methods for parser/formatter to CompatParameters plugin helper
 * Create a built-in plugin generator and template
 * Make serverengine log setting configurable (log rotation, etc)
 * Make it configurable what output plugins do for expiration of retries [#898](https://github.com/fluent/fluentd/issues/898)
