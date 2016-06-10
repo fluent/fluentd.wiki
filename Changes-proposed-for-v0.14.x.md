@@ -32,6 +32,9 @@ The list below is not sorted with priority. Following items in each sections dep
 * Optimize metadata generation in output
 * Optimize extracting placeholders in output
 
+## Improve tests
+* Add helper feature for checking `#try_write` and `#commit_write`
+
 ## Misc development tasks
 * ~~Create a plugin helper to create parser/formatter~~ [#1023](https://github.com/fluent/fluentd/pull/1023)
 * Add warnings or limitation for too many buffer chunk_keys to avoid combination explosion
