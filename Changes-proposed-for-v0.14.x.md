@@ -5,7 +5,7 @@ The list below is not sorted with priority. Following items in each sections dep
 # Changes proposed for v0.14.x
 
 ## Buffer and standard format
-* Make it possible to split a large event stream into 2 ore more smaller chunks even in bulk append
+* Make it possible to split a large event stream into 2 or more smaller chunks even in bulk append
 * Create compressed chunk file buffer
 * Add a field in metadata about record format of buffer chunks
 * Create a plugin only for secondary to dump buffer to file [#873](https://github.com/fluent/fluentd/issues/873)
