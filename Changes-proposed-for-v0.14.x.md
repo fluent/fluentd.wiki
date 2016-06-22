@@ -39,8 +39,8 @@ The list below is not sorted with priority. Following items in each sections dep
 * ~~Create a plugin helper to create parser/formatter~~ [#1023](https://github.com/fluent/fluentd/pull/1023)
 * ~~Add warnings or limitation for too many buffer chunk_keys to avoid combination explosion~~ [#1054](https://github.com/fluent/fluentd/pull/1054)
 * ~~Move RecordFilter mixin to lib/fluent/compat~~ [#1044](https://github.com/fluent/fluentd/pull/1044) [#1052](https://github.com/fluent/fluentd/pull/1052)
-* Create a plugin helper to inject tag/time into records
-* Create a plugin helper to inject hostname into records [#804](https://github.com/fluent/fluentd/issues/804)
+* Create a plugin helper to inject tag/time into records [#1063](https://github.com/fluent/fluentd/pull/1063)
+* Create a plugin helper to inject hostname into records [#804](https://github.com/fluent/fluentd/issues/804) [#1063](https://github.com/fluent/fluentd/pull/1063)
 * Create a plugin helper to handle nested records and add a standard syntax for nested keys (JSONPath?) [#902](https://github.com/fluent/fluentd/issues/902) [#649](https://github.com/fluent/fluentd/issues/649)
 * Add methods for parser/formatter to CompatParameters plugin helper
 * Create a built-in plugin generator and template
