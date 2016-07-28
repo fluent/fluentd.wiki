@@ -5,7 +5,7 @@ The list below is not sorted with priority. Following items in each sections dep
 # Changes proposed for v0.14.x
 
 ## Buffer and standard format
-* Make it possible to split a large event stream into 2 or more smaller chunks even in bulk append [#1062](https://github.com/fluent/fluentd/pull/1062)
+* ~~Make it possible to split a large event stream into 2 or more smaller chunks even in bulk append~~ [#1062](https://github.com/fluent/fluentd/pull/1062)
 * Create compressed chunk file buffer
 * Add a field in metadata about record format of buffer chunks
 * Create a plugin only for secondary to dump buffer to file [#873](https://github.com/fluent/fluentd/issues/873)
@@ -14,7 +14,7 @@ The list below is not sorted with priority. Following items in each sections dep
 ## Forward plugin & protocol
 * Add `size` to tell the number of events in a message
 * Add `chunk_id` to propagate an unique id in a whole cluster for tracing/auditing
-* Merge authentication/authorization handshake protocol
+* Merge authentication/authorization handshake protocol [#813](https://github.com/fluent/fluentd/pull/813)
 * Create Socket/Server plugin helper for TLS
 * Make it possible to handle compressed chunks [#504](https://github.com/fluent/fluentd/issues/504)
 
@@ -42,7 +42,7 @@ The list below is not sorted with priority. Following items in each sections dep
 * ~~Create a plugin helper to inject tag/time into records~~ [#1063](https://github.com/fluent/fluentd/pull/1063)
 * ~~Create a plugin helper to inject hostname into records~~ [#804](https://github.com/fluent/fluentd/issues/804) [#1063](https://github.com/fluent/fluentd/pull/1063)
 * Create a plugin helper to handle nested records and add a standard syntax for nested keys (JSONPath?) [#902](https://github.com/fluent/fluentd/issues/902) [#649](https://github.com/fluent/fluentd/issues/649)
-* Add methods for parser/formatter to CompatParameters plugin helper [#1079](https://github.com/fluent/fluentd/pull/1079)
+* ~~Add methods for parser/formatter to CompatParameters plugin helper~~ [#1079](https://github.com/fluent/fluentd/pull/1079)
 * Create a built-in plugin generator and template
 * Make serverengine log setting configurable (log rotation, etc)
 * Make it configurable what output plugins do for expiration of retries [#898](https://github.com/fluent/fluentd/issues/898)
