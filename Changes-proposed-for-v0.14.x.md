@@ -12,8 +12,8 @@ The list below is not sorted with priority. Following items in each sections dep
 * Create a tool to read buffer chunk files with standard format
 
 ## Forward plugin & protocol
-* Add `size` to tell the number of events in a message
-* Add `chunk_id` to propagate an unique id in a whole cluster for tracing/auditing
+* Add `size` to tell the number of events in a message [#1135](https://github.com/fluent/fluentd/issues/1135)
+* ~~Add `chunk_id` to propagate an unique id in a whole cluster for tracing/auditing~~ (it is actually impossible because a event stream (chunk) might be split into 2 or more chunks)
 * Merge authentication/authorization handshake protocol [#813](https://github.com/fluent/fluentd/pull/813)
 * Create Socket/Server plugin helper for TLS
 * Make it possible to handle compressed chunks [#504](https://github.com/fluent/fluentd/issues/504)
@@ -46,7 +46,7 @@ The list below is not sorted with priority. Following items in each sections dep
 * Create a built-in plugin generator and template
 * Make serverengine log setting configurable (log rotation, etc)
 * Make it configurable what output plugins do for expiration of retries [#898](https://github.com/fluent/fluentd/issues/898)
-* Move `fluent/plugin/*_util.rb` to `fluent/util` with compat module [#1091](https://github.com/fluent/fluentd/pull/1091)
+* ~~Move `fluent/plugin/*_util.rb` to `fluent/util` with compat module~~ [#1091](https://github.com/fluent/fluentd/pull/1091)
 * Make built-in plugins free from ExecUtil to depend on Parser/Formatter plugins
 
 ## Release management
