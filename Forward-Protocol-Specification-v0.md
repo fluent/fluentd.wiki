@@ -7,6 +7,7 @@ This protocol version is v0. This spec is supported by Fluentd `v0.10` and `v0.1
 ### Changes
 
 * March 16, 2016: initial release of this specification
+* August 30, 2016: add an optional field: size
 
 ### Abstract
 
@@ -132,6 +133,7 @@ It carries an optional meta data for the request.
 
 - Client MAY send key-value pairs of options.
 - Server MAY just ignore any options given.
+- `size`: Clients MAY send the `size` option to show the number of event records in an entries by an integer as a value. Server can know the number of events without unpacking entries (especially for PackedForward mode).
 - `chunk`: Clients MAY send the `chunk` option to confirm the server receives event records. The value is a string of Base64 representation of 128 bits `unique_id` which is an ID of a set of events. 
 
 ```json
