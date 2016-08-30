@@ -12,7 +12,7 @@ The list below is not sorted with priority. Following items in each sections dep
 * Create a tool to read buffer chunk files with standard format [#1165](https://github.com/fluent/fluentd/pull/1165)
 
 ## Forward plugin & protocol
-* Add `size` to tell the number of events in a message [#1135](https://github.com/fluent/fluentd/issues/1135)
+* ~~Add `size` to tell the number of events in a message~~ [#1135](https://github.com/fluent/fluentd/issues/1135)
 * ~~Add `chunk_id` to propagate an unique id in a whole cluster for tracing/auditing~~ (it is actually impossible because a event stream (chunk) might be split into 2 or more chunks)
 * Merge authentication/authorization handshake protocol [#813](https://github.com/fluent/fluentd/pull/813) [#1136](https://github.com/fluent/fluentd/pull/1136)
 * Create Socket/Server plugin helper for TLS
@@ -27,8 +27,8 @@ The list below is not sorted with priority. Following items in each sections dep
 * Change restarting workers to do rolling restart
 
 ## Performance optimization
-* Add a method to return `time` and `record` on filter plugins (instead of `#format`, with pipeline) [#1140](https://github.com/fluent/fluentd/pull/1140)
-* Optimize filters by pipelining `#format` (and another) [#1145](https://github.com/fluent/fluentd/pull/1145)
+* ~~Add a method to return `time` and `record` on filter plugins (instead of `#format`, with pipeline)~~ [#1140](https://github.com/fluent/fluentd/pull/1140)
+* ~~Optimize filters by pipelining `#format` (and another)~~ [#1145](https://github.com/fluent/fluentd/pull/1145)
 * Optimize metadata generation in output
 * Optimize extracting placeholders in output
 
