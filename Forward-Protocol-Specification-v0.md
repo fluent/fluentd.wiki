@@ -137,7 +137,7 @@ It carries an optional meta data for the request.
 - `chunk`: Clients MAY send the `chunk` option to confirm the server receives event records. The value is a string of Base64 representation of 128 bits `unique_id` which is an ID of a set of events. 
 
 ```json
-{"chunk": "p8n9gmxTQVC8/nh2wlKKeQ=="}
+{"chunk": "p8n9gmxTQVC8/nh2wlKKeQ==", "size": 1023}
 ```
 
 ### Response
