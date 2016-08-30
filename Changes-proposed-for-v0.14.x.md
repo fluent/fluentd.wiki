@@ -6,17 +6,17 @@ The list below is not sorted with priority. Following items in each sections dep
 
 ## Buffer and standard format
 * ~~Make it possible to split a large event stream into 2 or more smaller chunks even in bulk append~~ [#1062](https://github.com/fluent/fluentd/pull/1062)
-* Create compressed chunk file buffer
+* Create compressed chunk file buffer [#1172](https://github.com/fluent/fluentd/pull/1172)
 * Add a field in metadata about record format of buffer chunks
-* Create a plugin only for secondary to dump buffer to file [#873](https://github.com/fluent/fluentd/issues/873)
-* Create a tool to read buffer chunk files with standard format
+* Create a plugin only for secondary to dump buffer to file [#873](https://github.com/fluent/fluentd/issues/873) [#1154](https://github.com/fluent/fluentd/pull/1154)
+* Create a tool to read buffer chunk files with standard format [#1165](https://github.com/fluent/fluentd/pull/1165)
 
 ## Forward plugin & protocol
 * Add `size` to tell the number of events in a message [#1135](https://github.com/fluent/fluentd/issues/1135)
 * ~~Add `chunk_id` to propagate an unique id in a whole cluster for tracing/auditing~~ (it is actually impossible because a event stream (chunk) might be split into 2 or more chunks)
-* Merge authentication/authorization handshake protocol [#813](https://github.com/fluent/fluentd/pull/813)
+* Merge authentication/authorization handshake protocol [#813](https://github.com/fluent/fluentd/pull/813) [#1136](https://github.com/fluent/fluentd/pull/1136)
 * Create Socket/Server plugin helper for TLS
-* Make it possible to handle compressed chunks [#504](https://github.com/fluent/fluentd/issues/504)
+* Make it possible to handle compressed chunks [#504](https://github.com/fluent/fluentd/issues/504) [#1179](https://github.com/fluent/fluentd/pull/1179)
 
 ## Multi processes & CPU cores
 * Create Socket/Server plugin helper for TCP/UDP
@@ -27,8 +27,8 @@ The list below is not sorted with priority. Following items in each sections dep
 * Change restarting workers to do rolling restart
 
 ## Performance optimization
-* Add a method to return `time` and `record` on filter plugins (instead of `#format`, with pipeline)
-* Optimize filters by pipelining `#format` (and another)
+* Add a method to return `time` and `record` on filter plugins (instead of `#format`, with pipeline) [#1140](https://github.com/fluent/fluentd/pull/1140)
+* Optimize filters by pipelining `#format` (and another) [#1145](https://github.com/fluent/fluentd/pull/1145)
 * Optimize metadata generation in output
 * Optimize extracting placeholders in output
 
