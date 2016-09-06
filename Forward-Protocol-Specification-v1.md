@@ -6,7 +6,7 @@ This protocol version is v1. This spec is supported by Fluentd `v0.14` (`v0.14.5
 
 ## Changes
 
-* August 30, 2016: start to write this draft
+* September 6, 2016: the first release of this spec.
 
 ### Major Changes Between v0 and v1
 
