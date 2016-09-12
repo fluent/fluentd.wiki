@@ -7,6 +7,7 @@ This protocol version is v1. This spec is supported by Fluentd `v0.14` (`v0.14.5
 ## Changes
 
 * September 6, 2016: the first release of this spec.
+* September 12, 2016: fix inconsistent specification about EventTime.
 
 ### Major Changes Between v0 and v1
 
@@ -329,15 +330,24 @@ It carries an optional meta data for the request.
 
 - Client MAY send `EventTime` instead of plain integer representation of second since unix epoch.
 - Server SHOULD accept both formats of integer and EventTime.
+- Binary representation of `EventTime` may be `fixext` or `ext`(with length 8).
 
 ```txt
-+----+----+----+----+----+----+----+----+----+----+
-|  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 |
-+----+----+----+----+----+----+----+----+----+----+
-| C7 | 00 | second from epoch |     nanosecond    |
-+----+----+----+----+----+----+----+----+----+----+
-|ext |type| 32bits integer BE | 32bits integer BE |
-+----+----+----+----+----+----+----+----+----+----+
++--------+----+----+----+----+----+----+----+----+----+
+|      1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 |
++--------+----+----+----+----+----+----+----+----+----+
+|     D7 | 00 | second from epoch |     nanosecond    |
++--------+----+----+----+----+----+----+----+----+----+
+| fixext |type| 32bits integer BE | 32bits integer BE |
++--------+----+----+----+----+----+----+----+----+----+
+
++--------+----+----+----+----+----+----+----+----+----+----+
+|      1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 | 11 |
++--------+----+----+----+----+----+----+----+----+----+----+
+|     C7 | 00 | 08 | second from epoch |     nanosecond    |
++--------+----+----+----+----+----+----+----+----+----+----+
+|   ext8 |type| len| 32bits integer BE | 32bits integer BE |
++--------+----+----+----+----+----+----+----+----+----+----+
 ```
 
 ### Grammar
