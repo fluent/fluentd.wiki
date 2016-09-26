@@ -6,23 +6,23 @@ The list below is not sorted with priority. Following items in each sections dep
 
 ## Buffer and standard format
 * ~~Make it possible to split a large event stream into 2 or more smaller chunks even in bulk append~~ [#1062](https://github.com/fluent/fluentd/pull/1062)
-* Create compressed chunk file buffer [#1172](https://github.com/fluent/fluentd/pull/1172)
+* ~~Create compressed chunk file buffer~~ [#1172](https://github.com/fluent/fluentd/pull/1172)
 * Add a field in metadata about record format of buffer chunks
-* Create a plugin only for secondary to dump buffer to file [#873](https://github.com/fluent/fluentd/issues/873) [#1154](https://github.com/fluent/fluentd/pull/1154)
-* Create a tool to read buffer chunk files with standard format [#1165](https://github.com/fluent/fluentd/pull/1165)
+* ~~Create a plugin only for secondary to dump buffer to file~~ [#873](https://github.com/fluent/fluentd/issues/873) [#1154](https://github.com/fluent/fluentd/pull/1154)
+* ~~Create a tool to read buffer chunk files with standard format~~ [#1165](https://github.com/fluent/fluentd/pull/1165)
 
 ## Forward plugin & protocol
 * ~~Add `size` to tell the number of events in a message~~ [#1135](https://github.com/fluent/fluentd/issues/1135)
 * ~~Add `chunk_id` to propagate an unique id in a whole cluster for tracing/auditing~~ (it is actually impossible because a event stream (chunk) might be split into 2 or more chunks)
-* Merge authentication/authorization handshake protocol [#813](https://github.com/fluent/fluentd/pull/813) [#1136](https://github.com/fluent/fluentd/pull/1136)
+* ~~Merge authentication/authorization handshake protocol~~ [#813](https://github.com/fluent/fluentd/pull/813) [#1136](https://github.com/fluent/fluentd/pull/1136)
 * Create Socket/Server plugin helper for TLS
-* Make it possible to handle compressed chunks [#504](https://github.com/fluent/fluentd/issues/504) [#1179](https://github.com/fluent/fluentd/pull/1179)
+* ~~Make it possible to handle compressed chunks~~ [#504](https://github.com/fluent/fluentd/issues/504) [#1179](https://github.com/fluent/fluentd/pull/1179)
 
 ## Multi processes & CPU cores
 * Create Socket/Server plugin helper for TCP/UDP
 * Make root path for buffers and storages
 * Enable multi process mode
-* Create Counter API [#858](https://github.com/fluent/fluentd/issues/858) [#855](https://github.com/fluent/fluentd/issues/855)
+* Create Counter API [#858](https://github.com/fluent/fluentd/issues/858) [#855](https://github.com/fluent/fluentd/issues/855) [#1241](https://github.com/fluent/fluentd/pull/1241)
 * Make it possible to limit buffer bytesize in system wide
 * Change restarting workers to do rolling restart
 
@@ -44,7 +44,7 @@ The list below is not sorted with priority. Following items in each sections dep
 * Create a plugin helper to handle nested records and add a standard syntax for nested keys (JSONPath?) [#902](https://github.com/fluent/fluentd/issues/902) [#649](https://github.com/fluent/fluentd/issues/649)
 * ~~Add methods for parser/formatter to CompatParameters plugin helper~~ [#1079](https://github.com/fluent/fluentd/pull/1079)
 * Create a built-in plugin generator and template
-* Make serverengine log setting configurable (log rotation, etc)
+* ~~Make serverengine log setting configurable (log rotation, etc)~~ [#1235](https://github.com/fluent/fluentd/pull/1235)
 * Make it configurable what output plugins do for expiration of retries [#898](https://github.com/fluent/fluentd/issues/898)
 * ~~Move `fluent/plugin/*_util.rb` to `fluent/util` with compat module~~ [#1091](https://github.com/fluent/fluentd/pull/1091)
 * Make built-in plugins free from ExecUtil to depend on Parser/Formatter plugins
