@@ -47,7 +47,7 @@ The list below is not sorted with priority. Following items in each sections dep
 * ~~Make serverengine log setting configurable (log rotation, etc)~~ [#1235](https://github.com/fluent/fluentd/pull/1235)
 * Make it configurable what output plugins do for expiration of retries [#898](https://github.com/fluent/fluentd/issues/898)
 * ~~Move `fluent/plugin/*_util.rb` to `fluent/util` with compat module~~ [#1091](https://github.com/fluent/fluentd/pull/1091)
-* Make built-in plugins free from ExecUtil to depend on Parser/Formatter plugins
+* Make built-in plugins free from ExecUtil to depend on Parser/Formatter plugins [#1297](https://github.com/fluent/fluentd/pull/1297)
 
 ## Release management
 * Create an automated tests & benchmark for Fluentd core
