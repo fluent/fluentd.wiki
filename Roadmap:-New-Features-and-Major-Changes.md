@@ -13,7 +13,7 @@ Only major changes are listed with versions. Planned all features are listed bel
   * Multi worker(CPU core) support
 
 ### 2017 Q1
-* v0.14.x
+* v0.14.x (or v1.x)
   * The new Counter API
   * TLS transferring support
 * v1
