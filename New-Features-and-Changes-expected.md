@@ -20,9 +20,6 @@ The list below is not sorted with priority. Following items in each sections dep
 * Optimize metadata generation in output
 * Optimize extracting placeholders in output
 
-## Improve tests
-* Add helper feature for checking `#try_write` and `#commit_write`
-
 ## Misc development tasks
 * Create a plugin helper to handle nested records and add a standard syntax for nested keys (JSONPath?) [#902](https://github.com/fluent/fluentd/issues/902) [#649](https://github.com/fluent/fluentd/issues/649)
 * Create a built-in plugin generator and template
