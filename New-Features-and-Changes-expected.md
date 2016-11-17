@@ -1,6 +1,7 @@
 The list below is not sorted with priority. Following items in each sections depends on leading items in many cases (except for Misc).
 
 # Changes proposed for v0.14.x
+Some minor features/changes may be implemented in v1.x.
 
 ## Buffer and standard format
 * Add a field in metadata about record format of buffer chunks
