@@ -1,5 +1,7 @@
 # Roadmap
 
+Only major changes are listed with versions. Planned all features are listed below.
+
 ### Nov 2016
 * v0.14.9 (Nov 15 2016: shipped)
   * Most built-in plugins are migrated into v0.14 APIs
