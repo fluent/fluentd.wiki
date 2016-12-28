@@ -2,17 +2,9 @@
 
 Only major changes are listed with versions. Planned all features are listed below.
 
-### Nov 2016
-* v0.14.9 (Nov 15 2016: shipped)
-  * Most built-in plugins are migrated into v0.14 APIs
-
-### Dec 2016
-* v0.14.10
-  * Socket/Server plugin helper
-* v0.14.11? (Dec 2016)
-  * Multi worker(CPU core) support
-
 ### 2017 Q1
+* v0.14.12 (Jan 2017)
+  * Multi worker (CPU core) support
 * v0.14.x (or v1.x)
   * The new Counter API
   * TLS transferring support
@@ -34,12 +26,11 @@ Some minor features/changes may be implemented in v1.x.
 * Create Socket/Server plugin helper for TLS
 
 ### Multi processes & CPU cores
-* Create Socket/Server plugin helper for TCP/UDP [#1312] (https://github.com/fluent/fluentd/pull/1312)
-* Make root path for buffers and storages
-* Enable multi process mode
+* Enable multi process mode [#1386](https://github.com/fluent/fluentd/pull/1386)
+* Change restarting workers to do rolling restart
+* Specified worker configuration [#1392](https://github.com/fluent/fluentd/issues/1392)
 * Create Counter API [#858](https://github.com/fluent/fluentd/issues/858) [#855](https://github.com/fluent/fluentd/issues/855) [#1241](https://github.com/fluent/fluentd/pull/1241)
 * Make it possible to limit buffer bytesize in system wide
-* Change restarting workers to do rolling restart
 
 ### Performance optimization
 * Optimize metadata generation in output
@@ -47,7 +38,7 @@ Some minor features/changes may be implemented in v1.x.
 
 ### Misc development tasks
 * Create a plugin helper to handle nested records and add a standard syntax for nested keys (JSONPath?) [#902](https://github.com/fluent/fluentd/issues/902) [#649](https://github.com/fluent/fluentd/issues/649)
-* Create a built-in plugin generator and template
+* Create a built-in plugin generator and template [#1376](https://github.com/fluent/fluentd/issues/1376)
 * Make it configurable what output plugins do for expiration of retries [#898](https://github.com/fluent/fluentd/issues/898)
 
 ### Release management
