@@ -74,11 +74,9 @@ https://github.com/fluent/fluentd/pull/653
 
 https://github.com/fluent/fluentd/pull/674
 
-## v0.15 (TBD)
+## v1.0 (2017 earlier)
 
-## v1.0 (2016 fall/2017 earlier)
-
-Finalized v0.12 and v0.14 changes, v1.0 will be released.
+Finalized v0.12 and v0.14 changes, fixed critical bugs, v1.0 will be released.
 
 ## TODO items
 
