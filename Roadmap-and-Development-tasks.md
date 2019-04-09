@@ -10,7 +10,7 @@ Plan to drop support in 2019. Currently, v0.12 is security maintenance mode.
 * out_file: Rotation support. Need feedback because we have logrotate or similar tool
 * in_http: HTTPS support. Need to migrate to socket helper first.
 * in_syslog: HTTPS support. It should be done by socket helper
-* in_monitor_anget: Use cool.io instead of webrick if needed
+* in_monitor_agent: Use cool.io instead of webrick if needed
 * in_tail: automatic compaction of pos file
 * buffer: [chunkio](https://github.com/edsiper/chunkio) based buffer
 * config: Environment variable based condition for docker/k8s use case
