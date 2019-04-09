@@ -1,0 +1,32 @@
+The list is based on community feedback.
+
+# v0.12
+
+Plan to drop support in 2019. Currently, v0.12 is security maintenance mode.
+
+# v1
+
+* out_forward: `keepalive` support. Check [keep_forward](https://github.com/sonots/fluent-plugin-keep-forward).
+* out_file: Rotation support. Need feedback because we have logrotate or similar tool
+* in_http: HTTPS support. Need to migrate to socket helper first.
+* in_syslog: HTTPS support. It should be done by socket helper
+* in_monitor_anget: Use cool.io instead of webrick if needed
+* in_tail: automatic compaction of pos file
+* buffer: [chunkio](https://github.com/edsiper/chunkio) based buffer
+* config: Environment variable based condition for docker/k8s use case
+* Drop dead ruby version support
+
+# v2 (start at 2020?)
+
+* Input side buffer for more flexible flow control
+* [Guild](https://rubykaigi.org/2018/presentations/ko1.html) based concurrency
+* Remove v0.12 code and API
+* Use C extension for core to improve the performance
+
+# Treasure Agent
+
+Support ARM platform for rpm/deb
+
+# Docker
+
+Become official image to support more platforms
