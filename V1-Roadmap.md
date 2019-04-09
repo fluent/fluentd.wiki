@@ -1,4 +1,4 @@
-# Fluentd's Roadmap
+# Roadmap for v1
 
 ## v0.12 (2014 winter)
 
