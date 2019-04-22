@@ -14,6 +14,7 @@ Plan to drop support in 2019. Currently, v0.12 is security maintenance mode.
 * in_tail: automatic compaction of pos file
 * buffer: [chunkio](https://github.com/edsiper/chunkio) based buffer
 * config: Environment variable based condition for docker/k8s use case
+* Replace cool.io with [async](https://github.com/socketry/async)
 * Drop dead ruby version support
 
 # v2 (start at 2020?)
