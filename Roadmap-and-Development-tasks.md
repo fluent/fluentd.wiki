@@ -30,4 +30,4 @@ Support ARM platform for rpm/deb
 
 # Docker
 
-Become official image to support more platforms
+<s>Become official image to support more platforms</s> ([link](https://hub.docker.com/_/fluentd/))
