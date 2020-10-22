@@ -1,3 +1,5 @@
 Welcome to the fluentd wiki!
 
 Come on down and visit us at http://fluentd.org/
+
+* [About TD-Agent and bundled fluentd version](https://github.com/fluent/fluentd/wiki/The-chronicle-of-TD-Agent)
