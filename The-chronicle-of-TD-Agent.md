@@ -10,8 +10,7 @@
 |4.0.1-x64|fluentd-1.11.2|
 
 
-<details>
-<summary>3.x (Windows)</summary>
+### 3.x
 
 
 |TD-Agent|Fluentd|
@@ -28,7 +27,7 @@
 |3.7.0-0-x64|fluentd-1.10.0|
 |3.7.1-0-x64|fluentd-1.10.2|
 |3.8.0-0-x64|fluentd-1.11.1|
-</details>
+
 
 Windows package were supported since TD-Agent 3.x.
 
