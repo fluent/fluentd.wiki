@@ -4,28 +4,28 @@
 
 ### 4.x
 
-|TD-Agent|Fluentd|
-|---|---|
-|4.0.0-x64|fluentd-1.11.1|
-|4.0.1-x64|fluentd-1.11.2|
+|TD-Agent|Fluentd|Ruby|
+|---|---|---|
+|4.0.0-x64|fluentd-1.11.1|Ruby 2.7.1p83 (2020-03-31 revision a0c7c23c9c) [x64-mingw32]|
+|4.0.1-x64|fluentd-1.11.2|Ruby 2.7.1p83 (2020-03-31 revision a0c7c23c9c) [x64-mingw32]|
 
 
 ### 3.x
 
 
-|TD-Agent|Fluentd|
-|---|---|
-|3.1.1-0-x64|fluentd-1.0.2|
-|3.2.1-0-x64|fluentd-1.2.6|
-|3.3.0-1-x64|fluentd-1.3.3|
-|3.4.0-0-x64|fluentd-1.4.2|
-|3.4.1-0-x64|fluentd-1.4.2|
-|3.5.0-0-x64|fluentd-1.7.0|
-|3.5.1-0-x64|fluentd-1.7.4|
-|3.6.0-0-x64|fluentd-1.9.2|
-|3.7.0-0-x64|fluentd-1.10.0|
-|3.7.1-0-x64|fluentd-1.10.2|
-|3.8.0-0-x64|fluentd-1.11.1|
+|TD-Agent|Fluentd|Ruby|
+|---|---|---|
+|3.1.1-0-x64|fluentd-1.0.2|ruby 2.4.2p198 (2017-09-14 revision 59899) [x64-mingw32]|
+|3.2.1-0-x64|fluentd-1.2.6|ruby 2.4.4p296 (2018-03-28 revision 63013) [x64-mingw32]|
+|3.3.0-1-x64|fluentd-1.3.3|ruby 2.4.5p335 (2018-10-18 revision 65137) [x64-mingw32]|
+|3.4.0-0-x64|fluentd-1.4.2|ruby 2.4.5p335 (2018-10-18 revision 65137) [x64-mingw32]|
+|3.4.1-0-x64|fluentd-1.4.2|ruby 2.4.6p354 (2019-04-01 revision 67394) [x64-mingw32]|
+|3.5.0-0-x64|fluentd-1.7.0|ruby 2.4.6p354 (2019-04-01 revision 67394) [x64-mingw32]|
+|3.5.1-0-x64|fluentd-1.7.4|ruby 2.4.9p362 (2019-10-02 revision 67824) [x64-mingw32]|
+|3.6.0-0-x64|fluentd-1.9.2|ruby 2.4.9p362 (2019-10-02 revision 67824) [x64-mingw32]|
+|3.7.0-0-x64|fluentd-1.10.0|ruby 2.4.9p362 (2019-10-02 revision 67824) [x64-mingw32]|
+|3.7.1-0-x64|fluentd-1.10.2|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
+|3.8.0-0-x64|fluentd-1.11.1|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
 
 
 Windows package were supported since TD-Agent 3.x.
