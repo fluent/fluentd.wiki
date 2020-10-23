@@ -30,3 +30,19 @@
 
 Windows package were supported since TD-Agent 3.x.
 
+## Red Hat Enterprise Linux
+
+### RHEL 8
+
+#### 4.x
+
+#### 3.x
+
+
+|TD-Agent|Fluentd|
+|---|---|
+|td-agent-3.5.1-0.el8.x86_64.rpm|fluentd-1.7.4|
+|td-agent-3.6.0-0.el8.x86_64.rpm|fluentd-1.9.2|
+|td-agent-3.7.0-0.el8.x86_64.rpm|fluentd-1.10.0|
+|td-agent-3.7.1-0.el8.x86_64.rpm|fluentd-1.10.2|
+|td-agent-3.8.0-0.el8.x86_64.rpm|fluentd-1.11.1|
