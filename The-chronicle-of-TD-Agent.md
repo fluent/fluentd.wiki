@@ -36,6 +36,16 @@ Windows package were supported since TD-Agent 3.x.
 
 #### 4.x
 
+|TD-Agent(x86_64)|Fluentd|
+|---|---|
+|td-agent-4.0.0-1.el8.x86_64.rpm|fluentd-1.11.1|
+|td-agent-4.0.1-1.el8.x86_64.rpm|fluentd-1.11.2|
+
+|TD-Agent(aarch64)|Fluentd|
+|---|---|
+|td-agent-4.0.0-1.el8.aarch64.rpm|fluentd-1.11.1|
+|td-agent-4.0.1-1.el8.aarch64.rpm|fluentd-1.11.2|
+
 #### 3.x
 
 
