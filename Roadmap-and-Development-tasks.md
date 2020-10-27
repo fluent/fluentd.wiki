@@ -2,7 +2,8 @@ The list is based on community feedback.
 
 # v0.12
 
-Plan to drop support in 2019. Currently, v0.12 is security maintenance mode.
+Currently, v0.12 is security maintenance mode since the end of 2019.
+ See [Drop schedule announcement in 2019](https://www.fluentd.org/blog/drop-schedule-announcement-in-2019)
 
 # v1
 
