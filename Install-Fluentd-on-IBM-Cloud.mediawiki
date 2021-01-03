@@ -1,4 +1,4 @@
-This documentation will describe how to Install Cassandra  on IBM Cloud. 
+This documentation will describe how to Install Fluentd on IBM Cloud. 
 Requirements/Prerequisites: 
 IBM Cloud Pay-As-You-Go or Subscription Account types. 
  
