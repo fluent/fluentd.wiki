@@ -28,7 +28,7 @@ We are assuming that you have logged-in to [IBM Cloud](http://cloud.ibm.com). No
 
 Enter the cluster name of your choice then click **Create** to provision.
 
-Please wait for few moments to provision the cluster. 
+>Please wait for few moments to provision the cluster. 
  
 ### Step 2: Deploy IBM Cloud Block Storage plug-in
 * Just like the step 1, click on the Catalog in the top menu again.
