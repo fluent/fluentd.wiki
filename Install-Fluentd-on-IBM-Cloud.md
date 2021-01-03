@@ -13,7 +13,7 @@ We are assuming that you have logged-in to [IBM Cloud](http://cloud.ibm.com). No
 
  ### Option 1: Create free Kubernates Engine:
 * Price Plan: Free
-* Now click create on the right to provision the free kubernetes cluster.
+* Now click **create** on the right to provision the free kubernetes cluster.
 Please wait for few moments to complete the cluster creation. 
  
 ### Option 2: Create Standard Kubernetes Engine with following attributes: 
@@ -28,7 +28,7 @@ Please wait for few moments to complete the cluster creation.
 * Worker nodes per zone: 2
 
 * Enter the cluster name of your choice.
-* Now Click Create to provision.
+* Now Click **Create** to provision.
 
 Please wait for few moment to provision the cluster. 
  
