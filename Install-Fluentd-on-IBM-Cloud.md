@@ -1,12 +1,12 @@
 This documentation will describe how to Install Fluentd on IBM Cloud. 
 
-## **Requirements/Prerequisites: **
+## Requirements/Prerequisites: 
 IBM Cloud Pay-As-You-Go or Subscription [Account types](https://cloud.ibm.com/docs/account?topic=account-accounts). 
  
-## **Installation Steps: **
+## Installation Steps: 
 We are assuming that you have logged-in to [IBM Cloud](http://cloud.ibm.com). Now follow the steps below:
  
-## **Step 1: Provision a Kubernetes Cluster**
+## Step 1: Provision a Kubernetes Cluster
 * Click on the [Catalog link](https://cloud.ibm.com/catalog) on the top menu.
 * Select  Services from left navigation menu of the Catalog page.
 * Now Search for Kubernetes Service and click on it.
@@ -14,7 +14,7 @@ We are assuming that you have logged-in to [IBM Cloud](http://cloud.ibm.com). No
  ### Option 1: Create free Kubernates Engine:
 `* Price Plan: Free
 
-`* Now click create on the right to provision the free kubernetes cluster.
+`Now click create on the right to provision the free kubernetes cluster.
 `Please wait for few moments to complete the cluster creation. 
  
 ### Option 2: Create Standard Kubernetes Engine with following attributes: 
@@ -24,9 +24,9 @@ We are assuming that you have logged-in to [IBM Cloud](http://cloud.ibm.com). No
 `Availability: Single Zone
 `Geography: Europe 
 `Worker Zone: London 02
-* * 4 VCPU
-* * 16 GB RAM
-* * Worker nodes per zone: 2
+*  4 VCPU
+*  16 GB RAM
+*  Worker nodes per zone: 2
 
 `Enter the cluster name of your choice.
 `Now Click Create to provision.
