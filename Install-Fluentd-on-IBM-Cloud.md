@@ -3,7 +3,7 @@ Requirements/Prerequisites:
 IBM Cloud Pay-As-You-Go or Subscription Account types. 
  
 Installation Steps: 
-We are assuming that you have logged-in to IBM Cloud. Now follow the steps below:
+We are assuming that you have logged-in to [IBM Cloud](http://cloud.ibm.com). Now follow the steps below:
  
 Step 1: Provision a Kubernetes Cluster
 Click on the Catalog link on the top menu.
