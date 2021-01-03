@@ -42,5 +42,31 @@ Enter the cluster name of your choice then click **Create** to provision.
 * Billing Method > 20 GB >Linux
 
 * Click on “I have agreed to the terms and conditions listed below”.
-Now a storage plugin will be available in the dashboard. 
- 
+> Now a storage plugin will be available in the dashboard. 
+
+### Step 3: Deploy Fluentd 
+* Again go to the catalog and search for “Fluentd”  and Click on it.
+* You will be taken to the "Fluentd" deployment page.
+> In the Cassandra creation page add the details below: 
+* Target: IBM Kubernetes Service
+* Method: Helm chart
+* Kubernetes cluster: mycluster-free (eu-de)
+* Target namespace: default
+* Workspace: fluentd-live
+* Resource group: Default
+
+> N.B: Change details as per your choice accordingly. 
+
+* Check on “I have agreed to the terms and conditions listed below”.
+* Click ** Install ** to deploy Fluentd. 
+> Please wait for all the process to complete. 
+
+### Step 4: Verify Installation 
+* Go to the [Resources List] (https://cloud.ibm.com/resources) in the Left Navigation Menu.
+* Click on Clusters > Select your Cluster.
+> You will be taken to your clusters overview page. You will see details of your cluster as well.
+* Find the Actions.. select list in the right corner. 
+* Click on it and select Web terminal from the dropdown menu.
+> Click ** install **, then - wait for couple of minutes to finish the process.
+* After completing the installation click on actions > Web terminal again.
+
