@@ -58,7 +58,7 @@ Enter the cluster name of your choice then click **Create** to provision.
 > N.B: Change details as per your choice accordingly. 
 
 * Check on “I have agreed to the terms and conditions listed below”.
-* Click ** Install ** to deploy Fluentd. 
+* Click **Install** to deploy Fluentd. 
 > Please wait for all the process to complete. 
 
 ### Step 4: Verify Installation 
@@ -67,6 +67,7 @@ Enter the cluster name of your choice then click **Create** to provision.
 > You will be taken to your clusters overview page. You will see details of your cluster as well.
 * Find the Actions.. select list in the right corner. 
 * Click on it and select Web terminal from the dropdown menu.
-> Click ** install **, then - wait for couple of minutes to finish the process.
-* After completing the installation click on actions > Web terminal again.
+> Click **install**, then - wait for couple of minutes to finish the process.
+* After completing the installation click on Actions > Web terminal again.
+> A command line terminal will appear.
 
