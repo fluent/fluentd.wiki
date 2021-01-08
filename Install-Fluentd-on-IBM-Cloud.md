@@ -62,7 +62,7 @@ Enter the cluster name of your choice then click **Create** to provision.
 > Please wait for all the process to complete. 
 
 ### Step 4: Verify Installation 
-* Go to the [Resources List] (https://cloud.ibm.com/resources) in the Left Navigation Menu.
+* Go to the [Resources List](https://cloud.ibm.com/resources) in the Left Navigation Menu.
 * Click on Clusters > Select your Cluster.
 > You will be taken to your clusters overview page. You will see details of your cluster as well.
 * Find the Actions.. select list in the right corner. 
