@@ -70,5 +70,6 @@ Enter the cluster name of your choice then click **Create** to provision.
 > Click **install**, then - wait for couple of minutes to finish the process.
 * After completing the installation click on Actions > Web terminal again.
 > A command line terminal will appear. Type the command below:
+
 ` kubectl get ns `
 
