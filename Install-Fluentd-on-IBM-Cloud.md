@@ -47,7 +47,7 @@ Enter the cluster name of your choice then click **Create** to provision.
 ### Step 3: Deploy Fluentd 
 * Again go to the catalog and search for “Fluentd”  and Click on it.
 * You will be taken to the "Fluentd" deployment page.
-> In the Cassandra creation page add the details below: 
+> In the Fluentd creation page add the details below: 
 * Target: IBM Kubernetes Service
 * Method: Helm chart
 * Kubernetes cluster: mycluster-free (eu-de)
