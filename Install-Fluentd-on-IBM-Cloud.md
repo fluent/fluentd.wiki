@@ -52,7 +52,7 @@ Enter the cluster name of your choice then click **Create** to provision.
 * Method: Helm chart
 * Kubernetes cluster: mycluster-free (eu-de)
 * Target namespace: default
-* Workspace: fluentd-live
+* Workspace: fluentd-01-24-2021
 * Resource group: Default
 
 > N.B: Change details as per your choice accordingly. 
@@ -69,5 +69,6 @@ Enter the cluster name of your choice then click **Create** to provision.
 * Click on it and select Web terminal from the dropdown menu.
 > Click **install**, then - wait for couple of minutes to finish the process.
 * After completing the installation click on Actions > Web terminal again.
-> A command line terminal will appear.
+> A command line terminal will appear. Type the command below:
+` kubectl get ns `
 
