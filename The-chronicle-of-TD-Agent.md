@@ -26,6 +26,7 @@
 |3.7.0-0-x64|fluentd-1.10.0|ruby 2.4.9p362 (2019-10-02 revision 67824) [x64-mingw32]|
 |3.7.1-0-x64|fluentd-1.10.2|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
 |3.8.0-0-x64|fluentd-1.11.1|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
+|3.8.1-0-x64|fluentd-1.11.5|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
 
 
 Windows package were supported since TD-Agent 3.x.
