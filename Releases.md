@@ -1,11 +1,11 @@
 
 |Version|Release|End of Life|
 |---|---|---|
-|0.11.4|October 14, 2020||
-|0.11.3|September 30, 2020||
-|0.11.2|August 5, 2020||
-|0.11.1|June 23, 2020||
-|0.11.0|June 4, 2020||
+|1.11.4|October 14, 2020||
+|1.11.3|September 30, 2020||
+|1.11.2|August 5, 2020||
+|1.11.1|June 23, 2020||
+|1.11.0|June 4, 2020||
 |1.10.4|May 12, 2020||
 |1.10.3|May 2, 2020||
 |1.10.2|April 15, 2020||
@@ -15,3 +15,24 @@
 |0.14.24|November 25, 2017|T.B.D.|
 |0.12.42|December 15, 2017|EOL|
 |0.12.41|November 16, 2017|EOL|
+
+# How to release Fluentd
+
+## Create PR
+  * Add entry CHANGELOG.md
+  * Bump version lib/fluent/version.rb
+  * Commit with message "vX.Y.Z"
+  * Example: https://github.com/fluent/fluentd/commit/b6e76c09d60ee866de6470f2bdd2551e7c8591d3
+
+## Rebase and merge PR
+
+  * Do not merge commit (Want to refer changelog entries in specific tag - git log v1.12.4)
+
+## Release gem files
+
+  ```sh
+  $ bundle exec rake build:all
+  $ bundle exec rake release
+  $ gem push pkg/fluentd-x.y.z-x64-mingw32.gem
+  $ gem push pkg/fluentd-x.y.z-x86-mingw32.gem
+  ```
