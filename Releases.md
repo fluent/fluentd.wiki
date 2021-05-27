@@ -22,11 +22,13 @@
   * Add entry CHANGELOG.md
   * Bump version lib/fluent/version.rb
   * Commit with message "vX.Y.Z"
-  * Example: https://github.com/fluent/fluentd/commit/b6e76c09d60ee866de6470f2bdd2551e7c8591d3
+  * Example: [v1.12.4](https://github.com/fluent/fluentd/commit/b6e76c09d60ee866de6470f2bdd2551e7c8591d3)
 
 ## Rebase and merge PR
 
   * Do not merge commit (Want to refer changelog entries in specific tag - git log v1.12.4)
+    * [Rebase and merge](https://docs.github.com/en/github/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#rebase-and-merge-your-pull-request-commits)
+    * Use it from pull down menu
 
 ## Release gem files
 
