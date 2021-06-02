@@ -38,3 +38,17 @@
   $ gem push pkg/fluentd-x.y.z-x64-mingw32.gem
   $ gem push pkg/fluentd-x.y.z-x86-mingw32.gem
   ```
+
+## Post a blog article
+
+ * [Fluentd Blog](https://www.fluentd.org/blog/)
+   * e.g.) https://www.fluentd.org/blog/fluentd-v1.12.3-has-been-released
+ * Send a pull request to https://github.com/fluent/fluentd-website/ to post a new article
+   * e.g.) https://github.com/fluent/fluentd-website/pull/139
+
+## Release new Fluentd Docker image & daemonset for Kubernetes
+
+HowTo:
+
+  * https://github.com/fluent/fluentd-docker-image/blob/master/MAINTAINING.md
+  * https://github.com/fluent/fluentd-kubernetes-daemonset/blob/master/MAINTAINING.md
