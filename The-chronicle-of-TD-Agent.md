@@ -6,10 +6,11 @@
 
 |TD-Agent|Fluentd|Ruby|
 |---|---|---|
-|4.0.0-x64|fluentd-1.11.1|Ruby 2.7.1p83 (2020-03-31 revision a0c7c23c9c) [x64-mingw32]|
-|4.0.1-x64|fluentd-1.11.2|Ruby 2.7.1p83 (2020-03-31 revision a0c7c23c9c) [x64-mingw32]|
-|4.1.0-x64|fluentd-1.12.1|Ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x64-mingw32]|
+|4.2.0-x64|fluentd-1.13.3|Ruby 2.7.4p191 (2021-07-07 revision a21a3b7d23) [x64-mingw32]|
 |4.1.1-x64|fluentd-1.12.3|Ruby 2.7.3p183 (2021-04-05 revision 6847ee089d) [x64-mingw32]|
+|4.1.0-x64|fluentd-1.12.1|Ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x64-mingw32]|
+|4.0.1-x64|fluentd-1.11.2|Ruby 2.7.1p83 (2020-03-31 revision a0c7c23c9c) [x64-mingw32]|
+|4.0.0-x64|fluentd-1.11.1|Ruby 2.7.1p83 (2020-03-31 revision a0c7c23c9c) [x64-mingw32]|
 
 ### 3.x
 
@@ -29,7 +30,6 @@
 |3.8.0-0-x64|fluentd-1.11.1|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
 |3.8.1-0-x64|fluentd-1.11.5|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
 
-
 Windows package were supported since TD-Agent 3.x.
 
 ## Red Hat Enterprise Linux
@@ -38,28 +38,21 @@ Windows package were supported since TD-Agent 3.x.
 
 #### 4.x
 
+x86_64/aarch64
+
 |TD-Agent(x86_64)|Fluentd|Ruby|
 |---|---|---|
-|td-agent-4.0.0-1.el8.x86_64.rpm|fluentd-1.11.1||
-|td-agent-4.0.1-1.el8.x86_64.rpm|fluentd-1.11.2||
+|td-agent-4.2.0-1.el8.x86_64.rpm|fluentd-1.13.3|ruby 2.7.4p191 (2021-07-07 revision a21a3b7d23) [x86_64-linux]|
 |td-agent-4.1.0-1.el8.x86_64.rpm|fluentd-1.12.1|ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]|
-|td-agent-4.2.0-1.el8.x86_64.rpm|fluentd-1.13.3|ruby 2.7.4p191 (2021-07-07 revision a21a3b7d23) [x86_64-linux]|
-
-
-|TD-Agent(aarch64)|Fluentd|
-|---|---|
-|td-agent-4.0.0-1.el8.aarch64.rpm|fluentd-1.11.1|
-|td-agent-4.0.1-1.el8.aarch64.rpm|fluentd-1.11.2|
-|td-agent-4.1.0-1.el8.aarch64.rpm|fluentd-1.12.1|
-|td-agent-4.2.0-1.el8.x86_64.rpm|fluentd-1.13.3|ruby 2.7.4p191 (2021-07-07 revision a21a3b7d23) [x86_64-linux]|
+|td-agent-4.0.1-1.el8.x86_64.rpm|fluentd-1.11.2||
+|td-agent-4.0.0-1.el8.x86_64.rpm|fluentd-1.11.1||
 
 #### 3.x
 
-
 |TD-Agent|Fluentd|
 |---|---|
-|td-agent-3.5.1-0.el8.x86_64.rpm|fluentd-1.7.4|
-|td-agent-3.6.0-0.el8.x86_64.rpm|fluentd-1.9.2|
-|td-agent-3.7.0-0.el8.x86_64.rpm|fluentd-1.10.0|
-|td-agent-3.7.1-0.el8.x86_64.rpm|fluentd-1.10.2|
 |td-agent-3.8.0-0.el8.x86_64.rpm|fluentd-1.11.1|
+|td-agent-3.7.1-0.el8.x86_64.rpm|fluentd-1.10.2|
+|td-agent-3.7.0-0.el8.x86_64.rpm|fluentd-1.10.0|
+|td-agent-3.6.0-0.el8.x86_64.rpm|fluentd-1.9.2|
+|td-agent-3.5.1-0.el8.x86_64.rpm|fluentd-1.7.4|
