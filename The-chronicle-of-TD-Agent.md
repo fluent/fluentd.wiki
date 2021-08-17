@@ -43,12 +43,15 @@ Windows package were supported since TD-Agent 3.x.
 |td-agent-4.0.0-1.el8.x86_64.rpm|fluentd-1.11.1||
 |td-agent-4.0.1-1.el8.x86_64.rpm|fluentd-1.11.2||
 |td-agent-4.1.0-1.el8.x86_64.rpm|fluentd-1.12.1|ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]|
+|td-agent-4.2.0-1.el8.x86_64.rpm|fluentd-1.13.3|ruby 2.7.4p191 (2021-07-07 revision a21a3b7d23) [x86_64-linux]|
+
 
 |TD-Agent(aarch64)|Fluentd|
 |---|---|
 |td-agent-4.0.0-1.el8.aarch64.rpm|fluentd-1.11.1|
 |td-agent-4.0.1-1.el8.aarch64.rpm|fluentd-1.11.2|
 |td-agent-4.1.0-1.el8.aarch64.rpm|fluentd-1.12.1|
+|td-agent-4.2.0-1.el8.x86_64.rpm|fluentd-1.13.3|ruby 2.7.4p191 (2021-07-07 revision a21a3b7d23) [x86_64-linux]|
 
 #### 3.x
 
