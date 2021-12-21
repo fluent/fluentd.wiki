@@ -21,6 +21,7 @@
 ## Create PR
   * Add entry CHANGELOG.md
   * Bump version lib/fluent/version.rb
+  * Update `Supported Versions` in [SECURITY.md](https://github.com/fluent/fluentd/blob/master/SECURITY.md) when major or minor version (x or y in x.y.z) is updated
   * Commit with message "vX.Y.Z"
   * Example: [v1.12.4](https://github.com/fluent/fluentd/commit/b6e76c09d60ee866de6470f2bdd2551e7c8591d3)
 
