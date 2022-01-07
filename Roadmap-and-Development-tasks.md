@@ -28,7 +28,7 @@ Currently, v0.12 is security maintenance mode since the end of 2019.
 
 # Treasure Agent
 
-Support ARM platform for rpm/deb
+<s>Support ARM platform for rpm/deb</s> Done (since td-agent 4)
 
 # Docker
 
