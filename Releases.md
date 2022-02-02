@@ -38,6 +38,7 @@
   $ bundle exec rake release
   $ gem push pkg/fluentd-x.y.z-x64-mingw32.gem
   $ gem push pkg/fluentd-x.y.z-x86-mingw32.gem
+  $ gem push pkg/fluentd-x.y.z-x64-mingw-ucrt.gem
   ```
 
 ## Post a blog article
