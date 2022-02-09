@@ -33,6 +33,8 @@
 
 ## Release gem files
 
+Note: Since Fluentd v1.14.4, you need to use Ruby v3.1 (or later).
+
   ```sh
   $ bundle exec rake build:all
   $ bundle exec rake release
