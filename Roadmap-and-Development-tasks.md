@@ -19,7 +19,7 @@ Currently, v0.12 is security maintenance mode since the end of 2019.
 * Make test stable
 * Drop dead ruby version support
 
-# v2 (start at 2020?)
+# v2
 
 * Input side buffer for more flexible flow control
 * [Guild](https://rubykaigi.org/2018/presentations/ko1.html) based concurrency
