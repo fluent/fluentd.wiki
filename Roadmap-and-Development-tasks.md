@@ -27,6 +27,7 @@ Currently, v0.12 is security maintenance mode since the end of 2019.
 * Use C extension for core to improve the performance
 * Make `strict_config_value=true` by default
 * Concurrent in_tail
+* [v2 issues](https://github.com/fluent/fluentd/issues?q=is%3Aissue+is%3Aopen+label%3Av2)
 
 # Treasure Agent
 
