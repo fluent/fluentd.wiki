@@ -26,6 +26,7 @@ Currently, v0.12 is security maintenance mode since the end of 2019.
 * Remove v0.12 code and API
 * Use C extension for core to improve the performance
 * Make `strict_config_value=true` by default
+* Concurrent in_tail
 
 # Treasure Agent
 
