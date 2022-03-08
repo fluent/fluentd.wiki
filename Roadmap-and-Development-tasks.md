@@ -1,9 +1,14 @@
 The list is based on community feedback.
 
-# v0.12
+# v2
 
-Currently, v0.12 is security maintenance mode since the end of 2019.
- See [Drop schedule announcement in 2019](https://www.fluentd.org/blog/drop-schedule-announcement-in-2019)
+* Input side buffer for more flexible flow control
+* [Ractor(FKA Guild)](https://rubykaigi.org/2018/presentations/ko1.html) based concurrency
+* Remove v0.12 code and API
+* Use C extension for core to improve the performance
+* Make `strict_config_value=true` by default
+* Concurrent in_tail
+* [v2 issues](https://github.com/fluent/fluentd/issues?q=is%3Aissue+is%3Aopen+label%3Av2)
 
 # v1
 
@@ -19,15 +24,10 @@ Currently, v0.12 is security maintenance mode since the end of 2019.
 * Make test stable
 * Drop dead ruby version support
 
-# v2
+# v0.12
 
-* Input side buffer for more flexible flow control
-* [Ractor(FKA Guild)](https://rubykaigi.org/2018/presentations/ko1.html) based concurrency
-* Remove v0.12 code and API
-* Use C extension for core to improve the performance
-* Make `strict_config_value=true` by default
-* Concurrent in_tail
-* [v2 issues](https://github.com/fluent/fluentd/issues?q=is%3Aissue+is%3Aopen+label%3Av2)
+v0.12 is already reached EOL.
+ See [Drop schedule announcement in 2019](https://www.fluentd.org/blog/drop-schedule-announcement-in-2019)
 
 # Treasure Agent
 
