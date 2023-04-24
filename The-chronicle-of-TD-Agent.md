@@ -42,6 +42,9 @@ x86_64/aarch64
 
 |TD-Agent(x86_64)|Fluentd|Ruby|
 |---|---|---|
+|td-agent-4.4.2-1.el8.x86_64.rpm|fluentd-1.15.3|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x86_64-linux]|
+|td-agent-4.4.1-1.el8.x86_64.rpm|fluentd-1.15.2|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x86_64-linux]|
+|td-agent-4.4.0-1.el8.x86_64.rpm|fluentd-1.15.1|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x86_64-linux]|
 |td-agent-4.3.2-1.el8.x86_64.rpm|fluentd-1.14.6|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x86_64-linux]|
 |td-agent-4.3.1-1.el8.x86_64.rpm|fluentd-1.14.6|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x86_64-linux]|
 |td-agent-4.3.0-1.el8.x86_64.rpm|fluentd-1.14.3|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x86_64-linux]|
