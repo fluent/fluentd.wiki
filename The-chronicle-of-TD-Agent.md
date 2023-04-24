@@ -15,7 +15,7 @@
 ### 3.x
 
 <details>
-  <summary>3.x was deprecated</summary>
+  <summary>3.x was deprecated (EOL since Feb 2022)</summary>
   
 |TD-Agent|Fluentd|Ruby|
 |---|---|---|
@@ -37,6 +37,19 @@ Windows package were supported since TD-Agent 3.x.
 </details>
 
 ## Red Hat Enterprise Linux
+
+### RHEL 9
+
+#### 4.x
+
+x86_64/aarch64
+
+|TD-Agent(x86_64)|Fluentd|Ruby|
+|---|---|---|
+|td-agent-4.4.2-1.el9.x86_64.rpm|fluentd-1.15.3|ruby 3.1.2p20 (2022-04-12 revision 4491bb740a) [x86_64-linux]|
+|td-agent-4.4.1-1.el9.x86_64.rpm|fluentd-1.15.2|ruby 3.1.2p20 (2022-04-12 revision 4491bb740a) [x86_64-linux]|
+|td-agent-4.4.0-1.el9.x86_64.rpm|fluentd-1.15.1|ruby 3.1.2p20 (2022-04-12 revision 4491bb740a) [x86_64-linux]|
+|td-agent-4.3.2-1.el9.x86_64.rpm|fluentd-1.14.6|ruby 3.1.2p20 (2022-04-12 revision 4491bb740a) [x86_64-linux]|
 
 ### RHEL 8
 
@@ -60,6 +73,9 @@ x86_64/aarch64
 
 #### 3.x
 
+<details>
+  <summary>3.x was deprecated (EOL since Feb 2022)</summary>
+
 |TD-Agent|Fluentd|
 |---|---|
 |td-agent-3.8.0-0.el8.x86_64.rpm|fluentd-1.11.1|
@@ -67,3 +83,5 @@ x86_64/aarch64
 |td-agent-3.7.0-0.el8.x86_64.rpm|fluentd-1.10.0|
 |td-agent-3.6.0-0.el8.x86_64.rpm|fluentd-1.9.2|
 |td-agent-3.5.1-0.el8.x86_64.rpm|fluentd-1.7.4|
+
+</details>
