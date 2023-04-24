@@ -14,7 +14,9 @@
 
 ### 3.x
 
-
+<details>
+  <summary>3.x was deprecated</summary>
+  
 |TD-Agent|Fluentd|Ruby|
 |---|---|---|
 |3.8.1-0-x64|fluentd-1.11.5|ruby 2.4.10p364 (2020-03-31 revision 67879) [x64-mingw32]|
@@ -31,6 +33,8 @@
 |3.1.1-0-x64|fluentd-1.0.2|ruby 2.4.2p198 (2017-09-14 revision 59899) [x64-mingw32]|
 
 Windows package were supported since TD-Agent 3.x.
+
+</details>
 
 ## Red Hat Enterprise Linux
 
