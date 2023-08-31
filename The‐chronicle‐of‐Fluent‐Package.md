@@ -25,6 +25,11 @@
 
 ### RHEL 7 (x86_64/aarch64)
 
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|5.0.1|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x86_64-linux]|
+|5.0.0|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x86_64-linux]|
+
 ## Fluent Package (Normal release)
 
 Currently, same as Fluent Package (LTS)
