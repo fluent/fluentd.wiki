@@ -1,4 +1,4 @@
-# The chronicle of Fluent Package
+# History of bundled fluentd version
 
 ## Fluent Package (LTS)
 
