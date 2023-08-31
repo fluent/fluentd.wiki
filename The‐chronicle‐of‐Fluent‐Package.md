@@ -2,12 +2,12 @@
 
 ## Fluent Package (LTS)
 
-### Windows
+### Windows (x64)
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
-|5.0.1-x64|fluentd-1.16.2||
-|5.0.0-x64|fluentd-1.16.2||
+|5.0.1|fluentd-1.16.2||
+|5.0.0|fluentd-1.16.2||
 
 ### RHEL 9 (x86_64/aarch64)
 
