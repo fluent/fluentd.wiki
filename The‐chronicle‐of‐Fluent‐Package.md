@@ -6,8 +6,8 @@
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
-|5.0.1|fluentd-1.16.2||
-|5.0.0|fluentd-1.16.2||
+|5.0.1|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x64-mingw-ucrt]|
+|5.0.0|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x64-mingw-ucrt]|
 
 ### RHEL 9 (x86_64/aarch64)
 
