@@ -6,6 +6,8 @@
 
 |TD-Agent|Fluentd|Ruby|
 |---|---|---|
+|4.5.1-x64|fluentd-1.15.3||
+|4.5.0-x64|fluentd-1.16.1||
 |4.4.2-x64|fluentd-1.15.3|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x64-mingw32]|
 |4.4.1-x64|fluentd-1.15.2|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x64-mingw32]|
 |4.4.0-x64|fluentd-1.15.1|ruby 2.7.6p219 (2022-04-12 revision c9c2245c0a) [x64-mingw32]|
