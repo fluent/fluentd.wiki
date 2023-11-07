@@ -4,7 +4,7 @@ This is the first version of observability contexts of specification.
 
 ## Changes
 
-* November 7th, 2023: the first release of this spec.
+* November 7, 2023: the first release of this spec.
 
 ## Abstract
 
