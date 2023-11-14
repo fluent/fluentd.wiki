@@ -34,6 +34,7 @@
 ## Release gem files
 
 **Note: You need to use Ruby v3.1 or later to generage gems (since v1.14.4).**
+**Note: You don't need a Windows environment to build the gems for MinGW since it just changes the dependencies.**
 
   ```sh
   $ bundle exec rake build:all
