@@ -37,12 +37,12 @@
 
 **Note: You don't need a Windows environment to build the gems for MinGW since it just changes the dependencies.**
 
-  ```sh
-  $ bundle exec rake build:all
-  $ bundle exec rake release
-  $ gem push pkg/fluentd-x.y.z-x64-mingw32.gem
-  $ gem push pkg/fluentd-x.y.z-x86-mingw32.gem
-  $ gem push pkg/fluentd-x.y.z-x64-mingw-ucrt.gem
+  ```bash
+  bundle exec rake build:all
+  bundle exec rake release
+  gem push pkg/fluentd-x.y.z-x64-mingw32.gem
+  gem push pkg/fluentd-x.y.z-x86-mingw32.gem
+  gem push pkg/fluentd-x.y.z-x64-mingw-ucrt.gem
   ```
 
 ## Post a blog article
