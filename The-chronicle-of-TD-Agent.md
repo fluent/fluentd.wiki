@@ -100,3 +100,21 @@ x86_64/aarch64
 |td-agent-3.5.1-0.el8.x86_64.rpm|fluentd-1.7.4|
 
 </details>
+
+## Ubuntu 
+
+### Jammy Jellyfish (22.04 LTS)
+
+#### 4.x
+
+|TD-Agent(x86_64)|Fluentd|Ruby|
+|---|---|---|
+|td-agent-4.5.2-1|fluentd-1.16.3|ruby 3.1.4p223 (2023-03-30 revision 957bb7cb81) [x86_64-linux]|
+
+### Focal Fossa (20.04 LTS)
+
+#### 4.x
+
+|TD-Agent(x86_64)|Fluentd|Ruby|
+|---|---|---|
+|td-agent-4.5.2-1|fluentd-1.16.3|ruby 2.7.8p225 (2023-03-30 revision 1f4d455848) [x86_64-linux]|
