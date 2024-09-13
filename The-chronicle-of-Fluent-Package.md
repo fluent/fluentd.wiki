@@ -48,7 +48,7 @@ No support since 5.0.4.
 
 ## Fluent Package (Normal release)
 
-Currently, same as Fluent Package (LTS)
+Since 5.1.0, the content of package was different from Fluent Package (LTS)
 
 ### Windows
 
