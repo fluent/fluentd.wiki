@@ -1,5 +1,8 @@
 # History of bundled fluentd version
 
+* [Fluent Package (LTS)](#fluent-package-lts)
+* [Fluent Package](#fluent-package-normal-release)
+
 ## Fluent Package (LTS)
 
 ### Windows (x64)
