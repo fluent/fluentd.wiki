@@ -1,5 +1,7 @@
 # History of bundled fluentd version
 
+EOL: Dec, 2023
+
 ## Windows
 
 ### 4.x
