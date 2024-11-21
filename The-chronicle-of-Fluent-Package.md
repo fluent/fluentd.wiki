@@ -1,7 +1,9 @@
 # History of bundled fluentd version
 
 * [Fluent Package (LTS)](#fluent-package-lts)
+  * v5 (LTS) scheduled EOL: Dec, 2025 
 * [Fluent Package](#fluent-package-normal-release)
+  * v5 scheduled EOL: Aug, 2025
 
 ## Fluent Package (LTS)
 
