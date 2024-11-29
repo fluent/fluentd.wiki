@@ -30,6 +30,13 @@
   gem push pkg/fluentd-x.y.z-x64-mingw-ucrt.gem
   ```
 
+## Create release
+
+  * Select the tag in [tags](https://github.com/fluent/fluentd/tags).
+  * Select `Create release from tag`.
+  * Copy the content from `CHANGELOG.md`.
+  * Add `Contributors to this release (Alphabetical order)` section.
+
 ## Post a blog article
 
  * [Fluentd Blog](https://www.fluentd.org/blog/)
