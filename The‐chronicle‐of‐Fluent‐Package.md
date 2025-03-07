@@ -1,0 +1,1 @@
+Moved to [The chronicle of Fluent Package - fluent-package-builder Wiki](https://github.com/fluent/fluent-package-builder/wiki/The-chronicle-of-Fluent-Package)
