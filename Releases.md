@@ -28,6 +28,7 @@
   gem push pkg/fluentd-x.y.z-x64-mingw32.gem
   gem push pkg/fluentd-x.y.z-x86-mingw32.gem
   gem push pkg/fluentd-x.y.z-x64-mingw-ucrt.gem
+  gem push pkg/fluentd-x.y.z-aarch64-mingw-ucrt.gem
   ```
 
 ## Create release
